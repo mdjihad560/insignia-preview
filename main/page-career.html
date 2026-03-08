@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insignia</title>
+    <meta name="description" content="Full-featured, professional-looking software, saas and startup website template.">
+    <meta name="keywords" content="saas, saas template, site template, software, startup, digital product, html5, landing, marketing, bootstrap, uikit3, agency, ai, digital agency, it solutions, nodejs">
+    <link rel="canonical" href="https://unistudio.co/html/Insignia">
+    <meta name="theme-color" content="#178d72">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Insignia" />
+    <meta property="og:description" content="Full-featured, Professional-looking SaaS, Software and Startup Site Template." />
+    <meta property="og:url" content="https://unistudio.co/html/insignia/" />
+    <meta property="og:site_name" content="Insignia" />
+    <meta property="og:image:width" content="1180" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:image:type" content="image/png" />
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Insignia">
+    <meta name="twitter:description" content="Full-featured, Professional-looking SaaS, Software and Startup Site Template.">
+
+    <link rel="canonical" href="https://unistudio.co/html/insignia/" />
+
+    <!-- preload head styles -->
+    <link rel="preload" href="../assets/css/fonts.css" as="style">
+    <link rel="preload" href="../assets/css/unicons.min.css" as="style">
+    <link rel="preload" href="../assets/css/swiper-bundle.min.css" as="style">
+
+    <!-- preload footer scripts -->
+    <link rel="preload" href="../assets/js/libs/jquery.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/scrollmagic.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/swiper-bundle.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/anime.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/prettify.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/gsap.min.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/data-attr-helper.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/swiper-helper.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/anime-helper.js" as="script">
+    <link rel="preload" href="../assets/js/uikit-components-bs.js" as="script">
+    <link rel="preload" href="../assets/js/app-theme.js" as="script">
+
+    <!-- app head for bootstrap core -->
+    <script src="../assets/js/app-head-bs.js"></script>
+
+    <!-- include uni-core components -->
+    <link rel="stylesheet" href="../assets/js/uni-core/css/uni-core.min.css">
+
+    <!-- include styles -->
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/unicons.min.css">
+    <link rel="stylesheet" href="../assets/css/prettify.min.css">
+    <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
+
+    <!-- include main style -->
+    <link rel="stylesheet" href="../assets/css/theme/main.purge.css">
+
+    <!-- include scripts -->
+    <script src="../assets/js/uni-core/js/uni-core-bundle.min.js"></script>
+</head>
+
+<body class="uni-body panel page-career text-gray-900 dark:bg-black dark:text-white">
+
+    <!--  Search modal -->
+    <div id="uc-search-modal" class="uc-modal-full uc-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog d-flex justify-center bg-white text-dark dark:bg-gray-900 dark:text-white" data-uc-height-viewport="">
+
+            <div class="uc-modal-close-full m-1 p-0 vstack gap-narrow text-center">
+                <button class="icon-3 btn btn-md btn-dark dark:bg-white dark:text-dark w-24px sm:w-32px h-24px sm:h-32px rounded-circle flex-1" type="button">
+                    <i class="unicon-close"></i>
+                </button>
+                <span class="ft-tertiary fs-7">ESC</span>
+            </div>
+
+            <div class="panel w-100 sm:w-500px px-2 py-10">
+                <h3 class="h4 sm:h2 text-center">What are you looking for?</h3>
+                <form class="hstack gap-1 mt-4 border-bottom p-narrow dark:border-gray-700" action="?">
+                    <span class="d-inline-flex justify-center items-center w-24px sm:w-40 h-24px sm:h-40px opacity-50"><i class="unicon-search icon-3"></i></span>
+                    <input type="search" name="q" class="form-control-plaintext ms-1 fs-6 sm:fs-5 w-full dark:text-white" placeholder="Type your keyword.." aria-label="Search" autofocus>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!--  Newsletter modal -->
+    <div id="uc-newsletter-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog w-800px bg-white text-dark dark:bg-gray-900 dark:text-white rounded-3 p-1 overflow-hidden">
+            <button class="uc-modal-close-default p-0 icon-3 btn border-0 dark:text-white dark:text-opacity-50 hover:text-primary hover:rotate-90 duration-150 transition-all" type="button">
+                <i class="unicon-close"></i>
+            </button>
+            <div class="row md:child-cols-6 col-match g-0">
+                <div class="d-none md:d-flex">
+                    <div class="position-relative w-100 ratio-1x1 rounded-2 overflow-hidden">
+                        <img class="media-cover" src="../assets/images/common/newsletter.jpg" alt="Newsletter image">
+                    </div>
+                </div>
+                <div>
+                    <div class="panel vstack self-center p-4 md:py-8 text-center">
+                        <h3 class="h3 md:h2">Subscribe to our Newsletter</h3>
+                        <p class="ft-tertiary">Join 10k+ people to get notified about new posts, news and updates.</p>
+                        <div class="panel mt-2 lg:mt-4">
+                            <form class="vstack gap-1">
+                                <input type="email" class="form-control form-control-sm w-full fs-6 bg-white dark:border-white dark:border-gray-700" placeholder="Your email address..">
+                                <button type="submit" class="btn btn-sm btn-primary">Sign up</button>
+                            </form>
+                            <p class="fs-7 mt-2">Do not worry we don't spam!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Acccount modal -->
+    <div id="uc-account-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-500px bg-gray-25 text-dark dark:bg-gray-800 dark:text-white rounded">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack gap-2 md:gap-4 text-center">
+                <ul class="account-tabs-nav nav-x justify-center h6 py-2 border-bottom d-none" data-uc-switcher="animation: uc-animation-slide-bottom-small, uc-animation-slide-top-small">
+                    <li><a href="#">Sign in</a></li>
+                    <li><a href="#">Sign up</a></li>
+                    <li><a href="#">Reset password</a></li>
+                    <li><a href="#">Terms of use</a></li>
+                </ul>
+                <div class="account-tabs-content uc-switcher px-3 lg:px-4 py-4 lg:py-8 m-0 lg:mx-auto vstack justify-center items-center">
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Log in</h4>
+                            <div class="panel vstack gap-4 w-100 sm:w-350px mx-auto">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Password" required>
+                                    <div class="hstack justify-between items-start text-start">
+                                        <div class="form-check text-start rtl:text-end">
+                                            <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" id="inputCheckRemember">
+                                            <label class="hstack justify-between form-check-label fs-7 sm:fs-6" for="inputCheckRemember">Remember me?</label>
+                                        </div>
+                                        <a href="#" class="uc-link" data-uc-switcher-item="2">Forgot password</a>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Log in</button>
+                                </form>
+                                <div class="panel">
+                                    <hr class="m-0">
+                                    <span class="position-absolute top-50 start-50 translate-middle p-1 fs-7 text-uppercase bg-white dark:bg-gray-800">Or</span>
+                                </div>
+                                <div class="hstack gap-2">
+                                    <a href="#google" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-google"></i>
+                                    </a>
+                                    <a href="#facebook" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-facebook"></i>
+                                    </a>
+                                    <a href="#x" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-x-filled"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Have no account yet? <a class="uc-link" href="#" data-uc-switcher-item="1">Sign up</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Create an account</h4>
+                            <div class="panel vstack gap-4 w-100 sm:w-350px mx-auto">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="text" placeholder="Full name" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Password" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Re-enter Password" required>
+                                    <div class="hstack text-start">
+                                        <div class="form-check text-start rtl:text-end">
+                                            <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" required>
+                                            <label class="hstack justify-between form-check-label fs-7 sm:fs-6">I read and accept the <a href="#" class="uc-link ltr:ms-narrow rtl:me-narrow" data-uc-switcher-item="3">terms of use</a>. </label>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Sign up</button>
+                                </form>
+                                <div class="panel">
+                                    <hr class="m-0">
+                                    <span class="position-absolute top-50 start-50 translate-middle p-1 fs-7 text-uppercase bg-white dark:bg-gray-800">Or</span>
+                                </div>
+                                <div class="hstack gap-2">
+                                    <a href="#google" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-google"></i>
+                                    </a>
+                                    <a href="#facebook" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-facebook"></i>
+                                    </a>
+                                    <a href="#x" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-x-filled"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Already have an account? <a class="uc-link" href="#" data-uc-switcher-item="0">Log in</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Reset password</h4>
+                            <div class="panel w-100 sm:w-350px">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <div class="form-check text-start rtl:text-end">
+                                        <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" id="inputCheckVerify" required>
+                                        <label class="form-check-label fs-7 sm:fs-6" for="inputCheckVerify">
+                                            <span>I'm not a robot</span>.
+                                        </label>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Reset a password</button>
+                                </form>
+                            </div>
+                            <p class="fs-7 sm:fs-6 mt-2 sm:m-0">Remember your password? <a class="uc-link" href="#" data-uc-switcher-item="0">Log in</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4">
+                            <h4 class="h5 lg:h4 m-0">Terms of use</h4>
+                            <div class="page-content panel fs-6 text-start max-h-400px overflow-scroll">
+                                <p>Terms of use dolor sit amet consectetur, adipisicing elit. Recusandae provident ullam aperiam quo ad non corrupti sit vel quam repellat ipsa quod sed, repellendus adipisci, ducimus ea modi odio assumenda.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Disclaimers</h5>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Limitation on Liability</h5>
+                                <p>Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Copyright Policy</h5>
+                                <p>Dolor sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">General</h5>
+                                <p>Sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Do you agree to our terms? <a class="uc-link" href="#" data-uc-switcher-item="1">Sign up</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Menu panel -->
+    <div id="uc-menu-panel" data-uc-offcanvas="overlay: true;">
+        <div class="uc-offcanvas-bar bg-white text-dark dark:bg-gray-900 dark:text-white">
+
+            <header class="uc-offcanvas-header hstack justify-between items-center pb-2 bg-white dark:bg-gray-900">
+                <div class="uc-logo">
+                    <a href="index.html" class="h5 text-none text-gray-900 dark:text-white">
+                        <img class="w-128px d-none dark:d-block" src="../assets/images/main-logo/logo-dark.svg" alt="Insignia">
+                        <img class="w-128px d-block dark:d-none" src="../assets/images/main-logo/logo-light.svg" alt="Insignia">
+                    </a>
+                </div>
+                <button class="uc-offcanvas-close rtl:end-auto rtl:start-0 m-1 mt-2 icon-3 btn border-0 dark:text-white dark:text-opacity-50 hover:text-primary hover:rotate-90 duration-150 transition-all" type="button">
+                    <i class="unicon-close"></i>
+                </button>
+            </header>
+
+            <div class="panel">
+                <form id="search-panel" class="form-icon-group vstack gap-1 mb-2" data-uc-sticky="">
+                    <input type="email" class="form-control form-control-sm fs-7 rounded-default" placeholder="Search..">
+                    <span class="form-icon text-gray">
+                        <i class="unicon-search icon-1"></i>
+                    </span>
+                </form>
+                <ul class="nav-y gap-narrow fw-medium fs-6" data-uc-nav>
+                    <li class="uc-parent">
+                        <a href="index.html">Home</a>
+                        <ul class="uc-nav-sub">
+                            <li><a href="index.html">Home 01</a></li>
+                            <li><a href="index-2.html">Home 02</a></li>
+                            <li><a href="index-3.html">Home 03</a></li>
+                            <li><a href="index-4.html">Home 04</a></li>
+                            <li><a href="index-5.html">Home 05</a></li>
+                            <li><a href="#">Home 06 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 07 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 08 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 09 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 10 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="page-features.html">Features</a></li>
+                    <li><a href="page-pricing.html">Pricing</a></li>
+                    <li><a href="page-about.html">About</a></li>
+                    <li><a href="page-career.html">Career</a></li>
+                    <li><a href="page-contact.html">Contact</a></li>
+                    <li class="uc-parent"><a href="#">Inner Pages</a>
+                        <ul class="uc-nav-sub" data-uc-nav="">
+                            <li class="uc-parent"><a href="blog.html">Blog</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="blog.html">Full Width</a></li>
+                                    <li><a href="blog-2cols.html">Grid 2 Cols</a></li>
+                                    <li><a href="blog-3cols.html">Grid 3 Cols</a></li>
+                                    <li><a href="blog-4cols.html">Grid 4 Cols</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="blog-details.html">Blog - detail</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="blog-details.html">Blog detail</a></li>
+                                    <li><a href="blog-details-2.html">Blog detail - v2</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="#">Useful pages</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="sign-up.html">Sign up</a></li>
+                                    <li><a href="sign-in.html">Sign in</a></li>
+                                    <li><a href="reset-password.html">Reset password</a></li>
+                                    <li><a href="404.html">404 page</a></li>
+                                    <li><a href="coming-soon.html">Coming soon</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="#">Other pages</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="request-demo.html">Request demo</a></li>
+                                    <li><a href="request-demo-two.html">Request demo-2</a></li>
+                                    <li><a href="page-faq.html">FAQ</a></li>
+                                    <li><a href="page-terms.html">Terms of use</a></li>
+                                    <li><a href="page-privacy.html">Privacy policy</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="uc-parent"><a href="shop.html">Shop</a>
+                        <ul class="uc-nav-sub" data-uc-nav="">
+                            <li class="uc-parent"><a href="shop.html">Shop layouts</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="shop.html">Shop 4 cols</a></li>
+                                    <li><a href="shop-3.html">Shop 3 cols</a></li>
+                                    <li><a href="shop-2.html">Shop 2 cols</a></li>
+                                    <li><a href="shop-sidebar.html">Shop with sidebar</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="shop-category.html">Archive category</a></li>
+                            <li><a href="shop-product-detail.html">Product detail</a></li>
+                            <li><a href="shop-product-detail-2.html">Product detail - v2</a></li>
+                            <li><a href="shop-cart.html">Cart</a></li>
+                            <li><a href="shop-cart-2.html">Cart - v2</a></li>
+                            <li><a href="shop-checkout.html">Checkout</a></li>
+                            <li><a href="shop-checkout-2.html">Checkout - v2</a></li>
+                            <li><a href="shop-order.html">Order confirmation</a></li>
+                        </ul>
+                    </li>
+                    <li class="hr opacity-10 my-1"></li>
+                    <li><a href="sign-up.html">Create an account</a></li>
+                    <li><a href="sign-in.html">Log in</a></li>
+                    <li><a href="https://themeforest.net/user/sweetheme/portfolio">Buy Template</a></li>
+                </ul>
+                <ul class="social-icons nav-x mt-4">
+                    <li>
+                        <a href="#"><i class="unicon-logo-medium icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-x-filled icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-instagram icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-pinterest icon-2"></i></a>
+                    </li>
+                </ul>
+                <div class="py-2 hstack gap-2 mt-4 bg-white dark:bg-gray-900" data-uc-sticky="position: bottom">
+                    <div class="vstack gap-1">
+                        <span class="fs-7 opacity-60">Select theme:</span>
+                        <div class="darkmode-trigger" data-darkmode-switch="">
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider fs-5"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--  Cart panel -->
+    <div id="uc-cart-panel" data-uc-offcanvas="overlay: true; flip: true;">
+        <div class="uc-offcanvas-bar bg-white text-dark dark:bg-gray-900 dark:text-white">
+
+            <button class="uc-offcanvas-close top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="mini-cart-content vstack justify-between panel h-100">
+                <div class="mini-cart-header">
+                    <h3 class="title h5 m-0 text-dark dark:text-white">Shopping cart</h3>
+                </div>
+                <div class="mini-cart-listing panel flex-1 my-4 overflow-scroll">
+                    <p class="alert alert-warning" hidden>Your cart empty!</p>
+                    <div class="panel vstack gap-3">
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-07.jpg" alt="Laptop Cover">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Laptop Cover"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Laptop Cover</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$24.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-08.jpg" alt="Disney Toys">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Disney Toys"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Disney Toys</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$5.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-09.jpg" alt="Screen Axe">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Screen Axe"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Screen Axe</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$19.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-10.jpg" alt="Airpods Pro">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Airpods Pro"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Airpods Pro</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$49.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="mini-cart-footer panel pt-3 border-top">
+                    <div class="panel vstack gap-3 justify-between">
+                        <div class="mini-cart-total hstack justify-between">
+                            <h5 class="h5 m-0 text-dark dark:text-white">Subtotal</h5>
+                            <b class="fs-5">$97.00</b>
+                        </div>
+                        <div class="mini-cart-actions vstack gap-1">
+                            <a href="shop-cart.html" class="btn btn-md btn-outline-gray-100 text-dark dark:text-white dark:border-gray-700 dark:hover:bg-gray-700">View cart</a>
+                            <a href="shop-checkout.html" class="btn btn-md btn-primary text-white dark:bg-secondary dark:text-primary">Checkout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--  Favorites modal -->
+    <div id="uc-favorites-panel" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-500px bg-white text-dark dark:bg-gray-800 dark:text-white rounded">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack justify-center items-center gap-2 text-center py-8">
+                <i class="icon icon-4 unicon-bookmark mb-2 text-primary dark:text-white"></i>
+                <h2 class="h4 md:h3 m-0">Your favorites</h2>
+                <p class="fs-5 opacity-60">You have not yet added any recipe to your favorites list.</p>
+                <a href="#" class="btn btn-md btn-outline-gray-100 text-dark dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 mt-2 uc-modal-close">Browse recipes</a>
+            </div>
+        </div>
+    </div>
+
+    <!--  Contact modal -->
+    <div id="uc-contact-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-650px bg-gray-25 text-dark dark:bg-gray-800 dark:text-white rounded-1-5">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack gap-2 md:gap-4 text-center">
+                <div class="panel cstack px-3 md:px-4 py-4 md:py-8 m-0 lg:mx-auto">
+                    <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                        <h4 class="h5 lg:h4 m-0">Schedule your 15-minute demo now</h4>
+                        <div class="panel w-100 sm:w-350px md:w-500px mx-auto">
+                            <form class="vstack gap-2">
+                                <div class="vstack lg:hstack gap-2">
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="text" placeholder="Full name*" required>
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="text" placeholder="Last name*" required>
+                                </div>
+                                <div class="vstack lg:hstack gap-2">
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email*" required>
+                                    <input class="form-control h-48px w-100 md:w-1/2 rtl:text-end bg-white dark:border-white dark:text-dark" type="tel" placeholder="Phone number*" required>
+                                </div>
+                                <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="text" placeholder="Company name*" required>
+                                <textarea class="form-control min-h-150px w-full bg-white dark:border-white dark:text-dark" placeholder="Your message.."></textarea>
+                                <button class="btn btn-primary btn-md text-white mt-2" type="submit">Schedule my demo</button>
+                                <p class="fs-7 opacity-70 mt-2 text-center">We’ll tailor your demo to your immediate needs and answer all your questions. Get ready to see how it works!</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Bottom Actions Sticky -->
+    <div class="backtotop-wrap position-fixed bottom-0 end-0 z-99 m-2 vstack">
+        <div class="darkmode-trigger cstack w-40px h-40px rounded-circle text-none bg-gray-100 dark:bg-gray-700 dark:text-white" data-darkmode-toggle="">
+            <label class="switch">
+                <span class="sr-only">Dark mode toggle</span>
+                <input type="checkbox">
+                <span class="slider fs-5"></span>
+            </label>
+        </div>
+        <a class="btn btn-sm bg-primary text-white w-40px h-40px rounded-circle" href="to_top" data-uc-backtotop>
+            <i class="icon-2 unicon-chevron-up"></i>
+        </a>
+    </div>
+
+    <!-- Header start -->
+    <header class="uc-header uc-navbar-sticky-wrap z-999 " style="--uc-nav-height: 80px" data-uc-sticky="start: 100vh; show-on-up: true; animation: uc-animation-slide-top; sel-target: .uc-navbar-container; cls-active: uc-navbar-sticky; cls-inactive: uc-navbar-transparent; end: !*;">
+        <nav class="uc-navbar-container uc-navbar-float ft-tertiary z-1" data-anime="translateY: [-40, 0]; opacity: [0, 1]; easing: easeOutExpo; duration: 750; delay: 0;">
+            <div class="container sm:max-w-xl xl:max-w-2xl">
+                <div class="uc-navbar min-h-64px lg:min-h-80px text-dark dark:text-white" data-uc-navbar="mode: click; animation: uc-animation-slide-top-small; duration: 150;">
+                    <div class="uc-navbar-left">
+                        <a class="light-logo text-none d-block dark:d-none" href="index.html">
+                            <img class="w-150px" src="../assets/images/main-logo/logo-light.svg" alt="Insignia">
+                        </a>
+                        <a class="dark-logo d-none dark:d-block" href="index.html">
+                            <img class="w-150px" src="../assets/images/main-logo/logo-dark.svg" alt="Insignia">
+                        </a>
+                    </div>
+                    <div class="uc-navbar-center">
+                        <ul class="uc-navbar-nav gap-3 xl:gap-4 d-none lg:d-flex fw-semibold">
+                            <li><a href="page-features.html">Features</a></li>
+                            <li><a href="page-integrations.html">Integrations</a></li>
+                            <li><a href="page-about.html">About</a></li>
+                            <li><a href="page-pricing.html">Pricing</a></li>
+                            <li><a href="page-contact.html">Contact</a></li>
+                            <li>
+                                <a href="#">More <span data-uc-navbar-parent-icon></span></a>
+                                <div class="uc-navbar-dropdown" data-uc-drop="mode: click; offset: 0; boundary: !.uc-navbar; stretch: x; animation: uc-animation-slide-top-small; duration: 150;">
+                                    <div class="uc-drop-grid row child-cols g-4" data-uc-grid>
+                                        <div>
+                                            <div class="uc-drop-grid row child-cols g-4" data-uc-grid>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Main Pages</li>
+                                                        <li><a href="index.html">Home 01</a></li>
+                                                        <li><a href="index-2.html">Home 02</a></li>
+                                                        <li><a href="index-3.html">Home 03</a></li>
+                                                        <li><a href="index-4.html">Home 04</a></li>
+                                                        <li><a href="index-5.html">Home 05</a></li>
+                                                        <li><a href="#">Home 06 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 07 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 08 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 09 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 10 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Inner Pages</li>
+                                                        <li><a href="page-features.html">Features</a></li>
+                                                        <li><a href="page-pricing.html">Pricing</a></li>
+                                                        <li><a href="page-integrations.html">Integrations</a></li>
+                                                        <li><a href="single-integration.html">Single Integrations</a></li>
+                                                        <li><a href="page-about.html">About</a></li>
+                                                        <li><a href="page-career.html">Career</a></li>
+                                                        <li><a href="page-team.html">Team</a></li>
+                                                        <li><a href="page-career-detail.html">Job details</a></li>
+                                                        <li><a href="page-contact.html">Contact</a></li>
+                                                        <li><a href="page-contact-2.html">Contact v2</a></li>
+                                                        <li><a href="page-services.html">Services</a></li>
+                                                        <li><a href="page-service-detail.html">Services details</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">CMS Pages</li>
+                                                        <li><a href="blog.html">Modern</a></li>
+                                                        <li><a href="blog-classic.html">Classic</a></li>
+                                                        <li><a href="blog-2cols.html">Grid 2 cols</a></li>
+                                                        <li><a href="blog-3cols.html">Grid 3 cols</a></li>
+                                                        <li><a href="blog-4cols.html">Grid 4 cols</a></li>
+                                                        <li><a href="blog-category.html">Category</a></li>
+                                                        <li><a href="blog-author.html">Author</a></li>
+                                                        <li><a href="blog-details.html">Blog single</a></li>
+                                                        <li><a href="blog-details-2.html">Blog single v2</a></li>
+                                                        <li><a href="blog-details-3.html">Blog single v3</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Shop Pages</li>
+                                                        <li><a href="shop.html">Grid 4 cols</a></li>
+                                                        <li><a href="shop-3.html">Grid 3 cols</a></li>
+                                                        <li><a href="shop-2.html">Grid 2 cols</a></li>
+                                                        <li><a href="shop-sidebar.html">Shop sidebar</a></li>
+                                                        <li><a href="shop-product-detail.html">Product detail</a></li>
+                                                        <li><a href="shop-product-detail-2.html">Product detail v2</a></li>
+                                                        <li><a href="shop-cart.html">Cart</a></li>
+                                                        <li><a href="shop-cart-2.html">Cart v2</a></li>
+                                                        <li><a href="shop-checkout.html">Checkout</a></li>
+                                                        <li><a href="shop-checkout-2.html">Checkout v2</a></li>
+                                                        <li><a href="shop-order.html">Order confirmation</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Other pages</li>
+                                                        <li><a href="sign-in.html">Sign in</a></li>
+                                                        <li><a href="sign-in-2.html">Sign in v2</a></li>
+                                                        <li><a href="sign-up.html">Sign up</a></li>
+                                                        <li><a href="sign-up-2.html">Sign up v2</a></li>
+                                                        <li><a href="reset-password.html">Reset password</a></li>
+                                                        <li><a href="reset-password-2.html">Reset password v2</a></li>
+                                                        <li><a href="request-demo.html">Request demo</a></li>
+                                                        <li><a href="request-demo-two.html">Request demo-2</a></li>
+                                                        <li><a href="404.html">404</a></li>
+                                                        <li><a href="coming-soon.html">Coming Soon</a></li>
+                                                        <li><a href="page-faq.html">Faq</a></li>
+                                                        <li><a href="page-terms.html">Terms of service</a></li>
+                                                        <li><a href="page-privacy.html">Privacy policy</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-3">
+                                            <div class="panel w-100 overflow-hidden">
+                                                <div class="ratio ratio-3x4 overflow-hidden rounded">
+                                                    <img src="../assets/images/template/menu-banner.jpg" alt="Let's build anything with Insignia!">
+                                                    <a class="position-cover" href="#" target="_blank"></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="uc-navbar-right">
+                        <ul class="uc-navbar-nav gap-3 xl:gap-4 d-none lg:d-flex fw-semibold ltr:ms-2 ltr:xl:ms-4 rtl:me-2 rtl:xl:me-4">
+                            <li>
+                                <div class="uc-navbar-dropdown p-3 w-300px ft-primary text-unset fs-6 fw-semibold p-0 hide-scrollbar rounded-2 overflow-hidden" data-uc-drop="mode: click; offset: 0; boundary: !.uc-navbar; animation: uc-animation-slide-top-small; duration: 150;">
+                                    <p class="fs-7">Insignia offers a comprehensive suite of tools that cover all aspects of your business.</p>
+                                    <form class="vstack gap-1 my-2">
+                                        <input class="form-control form-control-sm fs-7 w-full bg-gray-25 dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="text" placeholder="Full name" required>
+                                        <input class="form-control form-control-sm fs-7 w-full bg-gray-25 dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="email" placeholder="Your email" required>
+                                        <div class="hstack items-center justify-between mt-1">
+                                            <div class="form-check m-0">
+                                                <input id="header_request_demo_application" class="form-check-input rounded bg-white dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="checkbox" required>
+                                                <label for="header_request_demo_application" class="hstack justify-between form-check-label fw-semibold fs-7">I read and agree to <a href="page-terms.html" class="uc-link text-underline ltr:ms-narrow rtl:me-narrow dark:text-secondary">terms</a>.</label>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary dark:bg-secondary dark:text-primary btn-sm text-white mt-1" type="submit">Request a demo</button>
+                                    </form>
+                                    <p class="fs-7">We care about your data in our <a href="page-privacy.html" class="uc-link text-underline dark:text-secondary">privacy policy</a>.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-white text-none d-none lg:d-inline-flex" href="sign-up.html">create an account
+                            <i class="icon lg:icon-1 unicon unicon-user-avatar"></i>
+                        </a>
+                        <a class="d-block lg:d-none" href="#uc-menu-panel" data-uc-navbar-toggle-icon data-uc-toggle></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Header end -->
+
+    <!-- Wrapper start -->
+    <div id="wrapper" class="wrap">
+
+        <!-- Header start -->
+        <div id="hero_header" class="hero-header section panel overflow-hidden h-100">
+            <div class="section-outer panel pt-9 lg:pt-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="panel section-inner d-flex flex-column items-center justify-center gap-4" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                        <img src="../assets/images/common/common-01.svg" alt="Icon" class="common-01 d-inline-block position-absolute w-64px xl:w-80px text-yellow-400  d-none xl:d-block z-999" data-uc-svg>
+                        <img src="../assets/images/common/shape-02.svg" alt="Icon" class="shape-02 position-absolute w-80px xl:w-64px text-yellow-400 d-none xl:d-block z-999">
+                        <img src="../assets/images/common/shape-01.svg" alt="Icon" class="shape-01 position-absolute w-64px xl:w-80px text-yellow-400  d-none xl:d-block z-999">
+                        <div class="panel" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                            <div class="panel vstack justify-center gap-3 text-center max-w-950px">
+                                <div class="panel vstack items-center">
+                                    <h1 class="display-4 md:display-2 lg:display-1 text-inherit"><span class="text-secondary">Innovators</span> wanted join the insignia <span class="text-secondary">revolution</span></h1>
+                                    <p class="fs-4 text-inherit lg:w-700px">Choose a plan that fits your business today and scales with you tomorrow. Our flexible pricing adapts to your growth, so you only pay for what you need.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-content panel mt-4 sm:mt-5 xl:mt-6" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                        <div class="row child-cols-12 lg:child-cols-3 g-3 items-center">
+                            <div>
+                                <div class="panel d-none lg:d-block">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-400px ">
+                                        <img class="media-cover image " src="../assets/images/about/about-04.png" alt="Insignia">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="panel">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-300px ">
+                                        <img class="media-cover image " src="../assets/images/about/about-07.png" alt="Insignia">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="panel d-none lg:d-block">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-400px ">
+                                        <img class="media-cover image " src="../assets/images/about/about-08.png" alt="Insignia">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="panel d-none lg:d-block">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-300px ">
+                                        <img class="media-cover image " src="../assets/images/about/about-09.png" alt="Insignia">
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel gap-4 sm:gap-0 vstack sm:hstack justify-between items-center border-top xl:h-fit mt-4 sm:mt-5 xl:mt-6">
+                            <div class="panel vstack justify-center text-center gap-1 border-bottom sm:border-bottom-0 sm:border-end py-5 sm:py-3 sm:px-2 md:px-3">
+                                <h2 class="display-2 m-0">15M+</h2>
+                                <p class="fs-4 sm:fs-5 lg:fs-4">Mission complete, excellence delivered</p>
+                            </div>
+                            <div class="panel vstack justify-center text-center gap-1 border-bottom sm:border-bottom-0 sm:border-end py-5 sm:py-3 sm:px-2 md:px-3">
+                                <h2 class="display-2 m-0">93%</h2>
+                                <p class="fs-4 sm:fs-5 lg:fs-4">Built for performance, trusted for results</p>
+                            </div>
+                            <div class="panel vstack justify-center text-center gap-1 border-bottom sm:border-bottom-0 sm:border-end py-5 sm:py-3 sm:px-2 md:px-3">
+                                <h2 class="display-2 m-0">20+</h2>
+                                <p class="fs-4 sm:fs-5 lg:fs-4">Implying complexity with intuitive design</p>
+                            </div>
+                            <div class="panel vstack justify-center text-center gap-1 py-5 sm:py-2 sm:px-2 md:px-3">
+                                <h2 class="display-2 m-0">4K+</h2>
+                                <p class="fs-4 sm:fs-5 lg:fs-4">Making customers happy, every time</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header end -->
+
+        <!-- Section start -->
+        <div id="section_about" class="section-about section panel overflow-hidden">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="section-content">
+                            <div class="row g-4 lg:g-6 xl:g-10 items-center justify-between">
+                                <div class="xl:col-7">
+                                    <div class="panel lg:w-650px">
+                                        <h2 class="display-4 sm:display-2 m-0">Why you should work with us</h2>
+                                    </div>
+                                </div>
+                                <div class="xl:col-5">
+                                    <div class="panel">
+                                        <p class="fs-4 sm:fs-3 xl:fs-4">We bring expertise, innovation, and dedication to help you achieve your goals. With tailored strategies and a reliable team, we’re committed to driving your growth and long-term success.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel mt-6 lg:mt-7 xl:mt-9">
+                                <div class="row g-4 lg:g-6 xl:g-10 items-center">
+                                    <div class="lg:col-7">
+                                        <div class="row sm:child-cols-6 g-4">
+                                            <div>
+                                                <div class="panel vstack gap-2">
+                                                    <div class="panel">
+                                                        <img src="../assets/images/icons/computer.svg" alt="icon">
+                                                    </div>
+                                                    <div class="panel vstack gap-1 mt-1">
+                                                        <h6 class="display-5 sm:display-6 m-0">100% remote</h6>
+                                                        <p class="fs-5">Work from anywhere in the world with the flexibility to design your ideal workspace and lifestyle..</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <div class="panel vstack gap-2">
+                                                    <div class="panel">
+                                                        <img src="../assets/images/icons/time-quarter.svg" alt="icon">
+                                                    </div>
+                                                    <div class="panel vstack gap-1 mt-1">
+                                                        <h6 class="display-5 sm:display-6 m-0">Flexible hours</h6>
+                                                        <p class="fs-5">Set a schedule that works best for you—balance productivity with personal time.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <div class="panel vstack gap-2">
+                                                    <div class="panel">
+                                                        <img src="../assets/images/icons/package.svg" alt="icon">
+                                                    </div>
+                                                    <div class="panel vstack gap-1 mt-1">
+                                                        <h6 class="display-5 sm:display-6 m-0">Unlimited PTO</h6>
+                                                        <p class="fs-5">Take the time you need to recharge, travel, or focus on personal goals without limits.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <div class="panel vstack gap-2">
+                                                    <div class="panel">
+                                                        <img src="../assets/images/icons/remote.svg" alt="icon">
+                                                    </div>
+                                                    <div class="panel vstack gap-1 mt-1">
+                                                        <h6 class="display-5 sm:display-6 m-0">Great culture</h6>
+                                                        <p class="fs-5">Join a supportive, inclusive, and collaborative team where your voice truly matters.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="lg:col-5">
+                                        <div class="panel vstack items-center justify-center gap-2 bg-primary p-4 text-center h-450px text-white rounded overflow-hidden">
+                                            <img src="../assets/images/common/bg-01.svg" alt="background" class="position-absolute top-0 start-0 background z-999">
+                                            <img src="../assets/images/common/bg-02.svg" alt="background" class="position-absolute bottom-0 end-0 background z-999">
+                                            <img src="../assets/images/common/background-05.png" alt="background" class="w-100 h-100 background position-absolute z-9 opacity-50 mask-x-3">
+                                            <img src="../assets/images/common/ellipse-05.png" alt="ellipse" class="ellipse-05 position-absolute z-0 opacity-80">
+                                            <img src="../assets/images/common/ellipse-06.png" alt="ellipse" class="ellipse-06 position-absolute z-0 opacity-80">
+                                            <div class="panel vstack gap-2 justify-center items-center z-999">
+                                                <h4 class="display-4 m-0 text-inherit">And much more!</h4>
+                                                <p class="fs-4">Amazing perks & benefits! Browse job openings today</p>
+                                                <a class="btn btn-md bg-white text-primary border-0 text-primary text-none d-none lg:d-inline-flex w-fit" href="page-team.html">Join our team
+                                                    <i class="icon lg:icon-1 unicon unicon-events"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="section_clients" class="section-clients section panel overflow-hidden bg-primary dark:bg-gray-900">
+            <img src="../assets/images/common/ellipse-03.png" alt="ellipse" class="ellipse-03 position-absolute z-0 opacity-80 dark:d-none">
+            <img src="../assets/images/common/ellipse-05.png" alt="ellipse" class="ellipse-03 position-absolute z-0 opacity-80 dark:d-none">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="panel vstack sm:hstack justify-between items-center gap-4">
+                            <div class="panel sm:w-550px lg:w-700px">
+                                <h1 class="display-4 lg:display-2 m-0 text-white">Clients love our seamless company</h1>
+                            </div>
+                            <div class="panel">
+                                <img class="z-1 d-none xl:d-block text-yellow-400" src="../assets/images/common/emogie.svg" alt="background" data-uc-svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-content panel mt-4 sm:mt-8 xl:mt-9" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="panel main-companies-switcher uc-switcher overflow-hidden">
+                            <div class="panel">
+                                <div class="row g-4 xl:g-8 col-match">
+                                    <div class="sm:col-7 md:col-12 lg:col-7 order-2 sm:order-2 md:order-2 lg:order-1">
+                                        <div class="panel vstack justify-center gap-3 xl:gap-4 p-4 sm:p-5 xl:p-6 text-white bg-primary-600 dark:bg-gray-800 rounded">
+                                            <img class="text-secondary w-150px" src="../assets/images/brands/logo-01.svg" alt="Brand insignia" data-uc-svg>
+                                            <p class="fs-4 xl:fs-2">Insignia proactively manages our SaaS contracts and reporting, making our lives so much easier. Compared to similar products we've used in the past, the customer experience with Insignia has been!</p>
+                                            <div class="panel vstack sm:hstack sm:items-center justify-center space-between gap-2 g sm:gap-0 max-h-fit">
+                                                <div class="panel vstack gap-1 h-fit">
+                                                    <h6 class="display-6 m-0 text-inherit">Watson Rodriguez</h6>
+                                                    <span class="fs-6">Head of Growth - At Nexify</span>
+                                                </div>
+                                                <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:col-5 md:col-12 lg:col-5 order-1 sm:order-2 md:order-1 lg:order-2">
+                                        <div class="panel">
+                                            <div class="position-cover bg-black opacity-20 overflow-hidden top-0 start-0 end-0 rounded z-1"></div>
+                                            <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-100 ">
+                                                <img class="media-cover image " src="../assets/images/clients/client-01.png" alt="Insignia">
+                                            </figure>
+                                            <div class="position-absolute top-5 end-5 z-1">
+                                                <img class="z-1 text-secondary w-80px md:w-100px lg:80px xl:w-100" src="../assets/images/common/quote.svg" alt="Quote Icon" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel">
+                                <div class="row g-4 xl:g-8 col-match">
+                                    <div class="sm:col-7 md:col-12 lg:col-7 order-2 sm:order-2 md:order-2 lg:order-1">
+                                        <div class="panel vstack justify-center gap-3 xl:gap-4 p-4 sm:p-5 xl:p-6 text-white bg-primary-600 dark:bg-gray-800 rounded">
+                                            <img class="text-secondary w-150px" src="../assets/images/brands/logo-02.svg" alt="Brand insignia" data-uc-svg>
+                                            <p class="fs-4 xl:fs-2">Insignia has completely streamlined our SaaS management process, helping us stay organized and efficient. Compared to other tools we've used before, the experience with Insignia has been exceptional!</p>
+                                            <div class="panel vstack sm:hstack sm:items-center justify-center space-between gap-2 g sm:gap-0 max-h-fit">
+                                                <div class="panel vstack gap-1 h-fit">
+                                                    <h6 class="display-6 m-0 text-inherit">James Alexander</h6>
+                                                    <span class="fs-6">Operation Director - At Saphony</span>
+                                                </div>
+                                                <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:col-5 md:col-12 lg:col-5 order-1 sm:order-2 md:order-1 lg:order-2">
+                                        <div class="panel">
+                                            <div class="position-cover bg-black opacity-20 overflow-hidden top-0 start-0 end-0 rounded z-1"></div>
+                                            <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-100 ">
+                                                <img class="media-cover image " src="../assets/images/clients/client-02.png" alt="Insignia">
+                                            </figure>
+                                            <div class="position-absolute top-5 end-5 z-1">
+                                                <img class="z-1 text-secondary w-80px md:w-100px lg:80px xl:w-100" src="../assets/images/common/quote.svg" alt="Quote Icon" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel">
+                                <div class="row g-4 xl:g-8 col-match">
+                                    <div class="sm:col-7 md:col-12 lg:col-7 order-2 sm:order-2 md:order-2 lg:order-1">
+                                        <div class="panel vstack justify-center gap-3 xl:gap-4 p-4 sm:p-5 xl:p-6 text-white bg-primary-600 dark:bg-gray-800 rounded">
+                                            <img class="text-secondary w-150px" src="../assets/images/brands/logo-03.svg" alt="Brand insignia" data-uc-svg>
+                                            <p class="fs-4 xl:fs-2">Managing SaaS contracts used to be complex, but Insignia made everything smooth and effortless. Compared to other solutions we’ve tried before, our experience with Insignia has been remarkable!</p>
+                                            <div class="panel vstack sm:hstack sm:items-center justify-center space-between gap-2 g sm:gap-0 max-h-fit">
+                                                <div class="panel vstack gap-1 h-fit">
+                                                    <h6 class="display-6 m-0 text-inherit">James Adkinson</h6>
+                                                    <span class="fs-6">Web Developer, Jominya</span>
+                                                </div>
+                                                <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:col-5 md:col-12 lg:col-5 order-1 sm:order-2 md:order-1 lg:order-2">
+                                        <div class="panel">
+                                            <div class="position-cover bg-black opacity-20 overflow-hidden top-0 start-0 end-0 rounded z-1"></div>
+                                            <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-100 ">
+                                                <img class="media-cover image " src="../assets/images/clients/client-03.png" alt="Insignia">
+                                            </figure>
+                                            <div class="position-absolute top-5 end-5 z-1">
+                                                <img class="z-1 text-secondary w-80px md:w-100px lg:80px xl:w-100" src="../assets/images/common/quote.svg" alt="Quote Icon" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel">
+                                <div class="row g-4 xl:g-8 col-match">
+                                    <div class="sm:col-7 md:col-12 lg:col-7 order-2 sm:order-2 md:order-2 lg:order-1">
+                                        <div class="panel vstack justify-center gap-3 xl:gap-4 p-4 sm:p-5 xl:p-6 text-white bg-primary-600 dark:bg-gray-800 rounded">
+                                            <img class="text-secondary w-150px" src="../assets/images/brands/logo-04.svg" alt="Brand insignia" data-uc-svg>
+                                            <p class="fs-4 xl:fs-2">With Insignia, tracking and optimizing our SaaS tools has never been easier. Compared to previous platforms we relied on, the experience with Insignia has been fantastic!</p>
+                                            <div class="panel vstack sm:hstack sm:items-center justify-center space-between gap-2 g sm:gap-0 max-h-fit">
+                                                <div class="panel vstack gap-1 h-fit">
+                                                    <h6 class="display-6 m-0 text-inherit">John Alvarez</h6>
+                                                    <span class="fs-6">Ceo, At Sendyx</span>
+                                                </div>
+                                                <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:col-5 md:col-12 lg:col-5 order-1 sm:order-2 md:order-1 lg:order-2">
+                                        <div class="panel">
+                                            <div class="position-cover bg-black opacity-20 overflow-hidden top-0 start-0 end-0 rounded z-1"></div>
+                                            <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-100 ">
+                                                <img class="media-cover image " src="../assets/images/clients/client-04.png" alt="Insignia">
+                                            </figure>
+                                            <div class="position-absolute top-5 end-5 z-1">
+                                                <img class="z-1 text-secondary w-80px md:w-100px lg:80px xl:w-100" src="../assets/images/common/quote.svg" alt="Quote Icon" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel">
+                                <div class="row g-4 xl:g-8 col-match">
+                                    <div class="sm:col-7 md:col-12 lg:col-7 order-2 sm:order-2 md:order-2 lg:order-1">
+                                        <div class="panel vstack justify-center gap-3 xl:gap-4 p-4 sm:p-5 xl:p-6 text-white bg-primary-600 dark:bg-gray-800 rounded">
+                                            <img class="text-secondary w-150px" src="../assets/images/brands/logo-05.svg" alt="Brand insignia" data-uc-svg>
+                                            <p class="fs-4 xl:fs-2">Insignia takes the stress out of SaaS reporting and contract management for our team. Compared to similar services we’ve used before, the experience with Insignia has been incredible!</p>
+                                            <div class="panel vstack sm:hstack sm:items-center justify-center space-between gap-2 g sm:gap-0 max-h-fit">
+                                                <div class="panel vstack gap-1 h-fit">
+                                                    <h6 class="display-6 m-0 text-inherit">Blake Riley</h6>
+                                                    <span class="fs-6">Web Developer, Sisyphus</span>
+                                                </div>
+                                                <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:col-5 md:col-12 lg:col-5 order-1 sm:order-2 md:order-1 lg:order-2">
+                                        <div class="panel">
+                                            <div class="position-cover bg-black opacity-20 overflow-hidden top-0 start-0 end-0 rounded z-1"></div>
+                                            <figure class="featured-image m-0 rounded ratio ratio-1x1 rounded overflow-hidden h-100 ">
+                                                <img class="media-cover image " src="../assets/images/clients/client-05.png" alt="Insignia">
+                                            </figure>
+                                            <div class="position-absolute top-5 end-5 z-1">
+                                                <img class="z-1 text-secondary w-80px md:w-100px lg:80px xl:w-100" src="../assets/images/common/quote.svg" alt="Quote Icon" data-uc-svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel mt-4 sm:mt-6">
+                            <ul class="main-companies-nav hstack gap-1 justify-between text-center overflow-auto lg:overflow-hidden" data-uc-switcher="connect: .main-companies-switcher; animation: uc-animation-fade;">
+                                <li><a class="text-none" href="#"><img class="sm:w-100px xl:w-150px" src="../assets/images/brands/logo-01.svg" alt="Company Logo" data-uc-svg></a></li>
+                                <li><a class="text-none" href="#"><img class="sm:w-100px xl:w-150px" src="../assets/images/brands/logo-02.svg" alt="Company Logo" data-uc-svg></a></li>
+                                <li><a class="text-none" href="#"><img class="sm:w-100px xl:w-150px" src="../assets/images/brands/logo-03.svg" alt="Company Logo" data-uc-svg></a></li>
+                                <li><a class="text-none" href="#"><img class="sm:w-100px xl:w-150px" src="../assets/images/brands/logo-04.svg" alt="Company Logo" data-uc-svg></a></li>
+                                <li><a class="text-none" href="#"><img class="w-150px" src="../assets/images/brands/logo-05.svg" alt="Company Logo" data-uc-svg></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="section_job" class="section-job section panel overflow-hidden">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="section-content" data-uc-filter="target: .job-filter">
+                            <div class="row g-4 lg:g-6 xl:g-10 items-end justify-between">
+                                <div class="xl:col-6">
+                                    <div class="panel lg:w-650px">
+                                        <h2 class="display-4 sm:display-2 m-0">Join with <span class="text-secondary">insignia</span> let's work together</h2>
+                                    </div>
+                                </div>
+                                <div class="xl:col-6">
+                                    <div class="panel p-1 lg:p-2 border rounded bg-primary-50 dark:bg-gray-800">
+                                        <ul class="job-nav hstack gap-2 text-center overflow-auto lg:overflow-hidden">
+                                            <li data-uc-filter-control class="rounded"><a class="h5 xl:h4 h-64px rounded text-nowrap m-0 hover:text-primary dark:hover:text-white" href="#">All</a></li>
+                                            <li data-uc-filter-control=".design" class="rounded"><a class="h5 xl:h4 h-64px rounded text-nowrap m-0 hover:text-primary dark:hover:text-white" href="#">Design</a></li>
+                                            <li data-uc-filter-control=".development" class="rounded"><a class="h5 xl:h4 h-64px rounded text-nowrap m-0 hover:text-primary dark:hover:text-white" href="#">Development</a></li>
+                                            <li data-uc-filter-control=".engineering" class="rounded"><a class="h5 xl:h4 h-64px rounded text-nowrap m-0 hover:text-primary dark:hover:text-white" href="#">Engineering</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel mt-6 lg:mt-7 xl:mt-9">
+                                <div class="row sm:child-cols-6 lg:child-cols-4 g-4 col-match job-filter">
+                                    <div class="development">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Allentown, New Mexico</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Front-end Engineer</h3>
+                                                    <p class="fs-4">Build engaging user interfaces that make our sales tools simple, fast, and enjoyable.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="design">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Syracuse, Connecticut</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Customer Success Manager</h3>
+                                                    <p class="fs-4">Guide customers to success by helping them unlock the full potential of our platform.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="development">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>San Jose, South Dakota</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Frontend Engineer</h3>
+                                                    <p class="fs-4">Transform ideas into seamless digital experiences with clean, responsive design.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="design">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Elgin St. Celina, Delaware</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Sales Representative</h3>
+                                                    <p class="fs-4">Drive growth by connecting with clients and showing them the value of our solutions.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="design">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Utica, Pennsylvania</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Senior Product Manager</h3>
+                                                    <p class="fs-4">Shape product vision and strategy, ensuring we deliver tools customers truly love.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="development">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Boston, Massachusetts</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Backend Developer</h3>
+                                                    <p class="fs-4">Design and maintain scalable server-side applications that power our platform.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="engineering">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Portland, Oregon</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">DevOps Engineer</h3>
+                                                    <p class="fs-4">Streamline deployment processes and maintain robust infrastructure for our systems.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Hybrid</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="engineering">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Austin, Texas</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Quality Assurance Engineer</h3>
+                                                    <p class="fs-4">Ensure product excellence through comprehensive testing and quality control processes.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="development">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Seattle, Washington</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Full Stack Developer</h3>
+                                                    <p class="fs-4">Build end-to-end solutions combining frontend elegance with backend efficiency.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Contract</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="design">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Denver, Colorado</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">UX/UI Designer</h3>
+                                                    <p class="fs-4">Create intuitive and beautiful user experiences that delight our customers.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="engineering">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Miami, Florida</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Data Engineer</h3>
+                                                    <p class="fs-4">Build data pipelines and analytics infrastructure to drive business insights.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Hybrid</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="development">
+                                        <div class="panel vstack justify-center p-4 bg-primary-25 dark:bg-gray-900 rounded">
+                                            <div class="panel vstack gap-4">
+                                                <div class="panel hstack gap-1">
+                                                    <img src="../assets/images/icons/map.svg" alt="icon">
+                                                    <span>Chicago, Illinois</span>
+                                                </div>
+                                                <div class="panel vstack gap-2">
+                                                    <h3 class="h3 m-0">Mobile App Developer</h3>
+                                                    <p class="fs-4">Develop native mobile applications that bring our services to users on the go.</p>
+                                                </div>
+                                                <div class="panel hstack gap-2">
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Full-Time</span>
+                                                    <span class="py-narrow px-2 bg-white dark:bg-gray-800 w-fit rounded">Remote</span>
+                                                </div>
+                                                <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-none w-fit" href="sign-in.html">Submit now
+                                                    <i class="icon lg:icon-1 unicon unicon-chevron-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="section-blog" class="section-blog section panel overflow-hidden swiper-parent">
+            <div class="section-outer panel pb-6 lg:pb-8 xl:pb-10">
+                <div class="container max-w-2xl">
+                    <div class="section-inner panel">
+                        <div class="row child-cols-12 g-4 sm:g-6 xl:g-9">
+                            <div>
+                                <div class="section-header panel hstack justify-between">
+                                    <div class="vstack items-center sm:items-start text-center sm:text-start gap-2 xl:gap-3" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 500});">
+                                        <h3 class="display-4 lg:display-2 m-0">Check out <span class="text-secondary">the blogs</span> we have prepared for you</h3>
+                                    </div>
+                                    <div class="panel hstack items-end gap-1 xl:gap-2 d-none sm:d-flex" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 800;">
+                                        <a href="#" class="swiper-nav swiper-nav-prev btn bg-primary text-white dark:bg-white dark:text-primary w-48px h-48px xl:w-56px xl:h-56px rounded">
+                                            <span class="icon-2 unicon-arrow-left"></span>
+                                        </a>
+                                        <a href="#" class="swiper-nav swiper-nav-next btn bg-primary text-white dark:bg-white dark:text-primary w-48px h-48px xl:w-56px xl:h-56px rounded">
+                                            <span class="icon-2 unicon-arrow-right"></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="section-content panel expand-container ms-0">
+                                    <div class="swiper" data-uc-swiper="items: 1.6; gap: 16; loop: true; next: .swiper-nav-next; prev: .swiper-nav-prev;" data-uc-swiper-s="items: 3.2; gap: 24;" data-uc-swiper-m="items: 4; gap: 24;" data-uc-swiper-l="items: 4.70; gap: 24;">
+                                        <div class="swiper-wrapper" data-anime="onview: -100; targets: >*; translateX: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 600});">
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/blog-01.png" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Products</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">Business Operations Go Seamless</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/05.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Harry Bender</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Feb 26, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/blog-02.png" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Marketing</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">Team Productivity Reimagined</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/06.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Sam Jack</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Jan 16, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/blog-03.png" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Analytics</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">Workflows Made Effortless</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/07.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Adams Henry</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Jan 14, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/blog-04.png" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Development</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">Sales Automation Accelerated</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/08.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Alberto Gasspirini</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Mar 11, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/img-01.jpg" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Design</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">The Smart Buyer’s SaaS Guide</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/09.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Chloe Williams</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Oct 26, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/img-02.jpg" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Analytics</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">No-Code Disrupts Traditional SaaS</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/03.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Olly Smith</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Sep 20, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="blog-item panel rounded overflow-hidden text-white">
+                                                    <div class="position-cover bg-gradient-to-t from-black to-transparent opacity-60 z-99"></div>
+                                                    <figure class="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
+                                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/blog/img-03.jpg" alt="image">
+                                                    </figure>
+                                                    <header class="position-absolute start-0 bottom-0 z-999 gap-2 w-100 p-2 lg:p-3 h-100">
+                                                        <div class="panel vstack justify-between h-100">
+                                                            <span class="py-narrow px-2 fw-semibold bg-white rounded cstack text-primary w-fit dark:bg-secondary position-aboslute top-3 start-3">Products</span>
+                                                            <div class="panel vstack gap-2 justify-end">
+                                                                <h3 class="h3 title m-0 pe-4 text-inherit">Collaboration Tools Get Smarter</h3>
+                                                                <div class="panel hstack justify-between">
+                                                                    <div class="panel hstack gap-1">
+                                                                        <img class="w-32px h-32px rounded-circle overflow-hidden" src="../assets/images/avatars/04.jpg" alt="author">
+                                                                        <h6 class="h5 m-0 text-inherit">Owen Garcia</h6>
+                                                                    </div>
+                                                                    <span class="fs-6">Aug 04, 2025</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </header>
+                                                    <a href="blog-details.html" class="position-cover z-999"></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section End -->
+
+        <!-- Cta Start -->
+        <div id="section_cta" class="section-cta section panel">
+            <div class="section-outer panel pb-6 lg:pb-8 xl:pb-10" data-anime="onview: -100; translateY: [24, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 200;">
+                <div class="container max-w-2xl">
+                    <div class="section-inner panel overflow-hidden rounded bg-primary p-5 lg:p-9 text-white h-100">
+                        <div class="position-absolute top-0 start-0 w-64px sm:w-150px lg:80px xl:w-fit"><img src="../assets/images/common/rectangle-02.svg" alt="Rectangle Insignia"></div>
+                        <div class="position-absolute bottom-0 end-0 w-64px sm:w-150px lg:80px xl:w-fit"><img src="../assets/images/common/rectangle-03.svg" alt="Rectangle Insignia"></div>
+                        <div class="position-absolute w-48px lg:w-64px d-none sm:d-block" style="top: 12%; right: 12%;"><img src="../assets/images/common/shape-02.svg" alt="Shape Insignia"></div>
+                        <div class="position-absolute w-80px lg:w-100px d-none sm:d-block" style="left: 12%; bottom: 20%;"><img src="../assets/images/common/shape-01.svg" alt="Shape Insignia"></div>
+                        <div class="position-absolute text-yellow-400 d-none lg:d-block" style="right: 22%; bottom: 18%;"><img src="../assets/images/common/arrow-02.svg" alt="Arrows Insignia" data-uc-svg></div>
+                        <div class="hstack justify-center gap-0 mb-2">
+                            <img src="../assets/images/avatars/07.jpg" alt="Avatar-image" class="w-56px h-56px rounded-circle border border-3 border-primary dark:border-gray-900">
+                            <img src="../assets/images/avatars/08.jpg" alt="Avatar-image" class="w-56px h-56px rounded-circle border border-3 border-primary dark:border-gray-900 ms-n2">
+                            <img src="../assets/images/avatars/09.jpg" alt="Avatar-image" class="w-56px h-56px rounded-circle border border-3 border-primary dark:border-gray-900 d-none sm:d-block ms-n2">
+                            <img src="../assets/images/avatars/10.jpg" alt="Avatar-image" class="w-56px h-56px rounded-circle border border-3 border-primary dark:border-gray-900 d-none sm:d-block ms-n2">
+                            <span class="fs-6 ms-1 xl:ms-0">Over 1,5K join us</span>
+                        </div>
+                        <div class="panel vstack items-center gap-2 lg:gap-3 max-w-500px sm:max-w-600px lg:max-w-800px mx-auto text-center z-99" data-anime="onview: -100; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 200;">
+                            <h2 class="display-5 sm:display-3 lg:display-2 m-0 text-white">Transform your <span class="text-secondary">business potential</span> with Insingnia</h2>
+                            <p class="fs-6 sm:fs-4 text-white">Elevate your success with cutting-edge solutions—partner with us to unlock growth, efficiency, and unbeatable results.</p>
+                            <div class="panel w-100 sm:w-350px xl:w-500px mt-2">
+                                <form class="row child-cols g-1">
+                                    <div>
+                                        <div class="form-group inline-block">
+                                            <input type="email" class="form-control rounded-default h-48px w-full text-black bg-white" placeholder="Your email.." required="">
+                                        </div>
+                                    </div>
+                                    <div class="col-12 sm:col-auto">
+                                        <button class="btn btn-md bg-secondary text-primary border-0 rounded w-full h-48px">Subscribe</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cta End -->
+
+    </div>
+
+    <!-- Wrapper end -->
+
+    <!-- Footer start -->
+
+    <!-- Footer start -->
+    <footer id="uc-footer" class="uc-footer panel overflow-hidden " data-anime="onview: -100; translateY: [24, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 200;">
+        <div class="footer-outer">
+            <div class="container max-w-2xl">
+                <div class="footer-inner vstack gap-4 lg:gap-6 xl:gap-8">
+                    <div class="uc-footer-widgets panel">
+                        <div class="row child-cols-6 lg:child-cols g-4">
+                            <div class="col-12 xl:col-4">
+                                <div class="panel vstack items-start gap-3 xl:gap-4">
+                                    <div>
+                                        <a href="index.html" style="width: 140px">
+                                            <img class="w-200px d-block dark:d-none" src="../assets/images/main-logo/logo-light.svg" alt="Logo light">
+                                            <img class="w-200px d-none dark:d-block" src="../assets/images/main-logo/logo-dark.svg" alt="Logo dark">
+                                        </a>
+                                        <p class="fs-4 mt-2">Empowering your projects enhancing your success, every step of the way.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 sm:col">
+                                <div class="panel">
+                                    <div class="row child-cols-6 sm:child-cols-3 g-2 justify-end">
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Main pages</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="page-about.html">About</a></li>
+                                                    <li><a href="page-services.html">Services</a></li>
+                                                    <li><a href="page-pricing.html">Pricing</a></li>
+                                                    <li><a href="page-blog.html">Blog</a></li>
+                                                    <li><a href="page-contact.html">Contact</a></li>
+                                                    <li><a href="page-contact-2.html">Contact - v2</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Product</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="shop.html">Marketing</a></li>
+                                                    <li><a href="shop-sidebar.html">Sales</a></li>
+                                                    <li><a href="shop-product-detail.html">CMS</a></li>
+                                                    <li><a href="shop-order.html">Operations</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Features</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="page-feature.html">Core feature</a></li>
+                                                    <li><a href="page-integrations.html">Advanced feature</a></li>
+                                                    <li><a href="index.html">Customization</a></li>
+                                                    <li><a href="index.html">Update</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Resources</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="blog.html">Blog</a></li>
+                                                    <li><a href="page-team.html">Freelancers</a></li>
+                                                    <li><a href="page-faq.html">Style guide</a></li>
+                                                    <li><a href="sign-up.html">Login</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="uc-footer-bottom panel vstack lg:hstack gap-3 justify-center lg:justify-between mt-8">
+                <div class="container max-w-2xl">
+                    <div class="panel py-2 sm:py-4 border-top">
+                        <div class="vstack items-center gap-2 sm:gap-0 sm:hstack justify-between">
+                            <div class="panel text-dark dark:text-white">
+                                <p>© 2025 <a href="#" class="text-secondary text-none">Insignia</a> All Rights Reserved.</p>
+                            </div>
+                            <ul class="nav-x justify-center gap-2">
+                                <li><a class="w-32px h-32px cstack bg-primary text-white dark:bg-white dark:text-primary rounded" href="#"><i class="icon icon-1 unicon-logo-linkedin"></i></a></li>
+                                <li><a class="w-32px h-32px cstack bg-primary text-white dark:bg-white dark:text-primary rounded" href="#"><i class="icon icon-1 unicon-logo-dribbble"></i></a></li>
+                                <li><a class="w-32px h-32px cstack bg-primary text-white dark:bg-white dark:text-primary rounded" href="#"><i class="icon icon-1 unicon-logo-x-filled"></i></a></li>
+                                <li><a class="w-32px h-32px cstack bg-primary text-white dark:bg-white dark:text-primary rounded" href="#"><i class="icon icon-1 unicon-logo-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer End -->
+
+    <!-- Footer end -->
+
+    <!-- include jquery & bootstrap js - NO DEFER on critical dependencies -->
+    <script defer src="../assets/js/libs/jquery.min.js"></script>
+    <script defer src="../assets/js/libs/bootstrap.min.js"></script>
+
+    <!-- include scripts - NO DEFER -->
+    <script defer src="../assets/js/libs/anime.min.js"></script>
+    <script defer src="../assets/js/libs/swiper-bundle.min.js"></script>
+    <script defer src="../assets/js/libs/typed.min.js"></script>
+    <script defer src="../assets/js/libs/scrollmagic.min.js"></script>
+    <script defer src="../assets/js/libs/prettify.min.js"></script>
+    <script defer src="../assets/js/libs/gsap.min.js"></script>
+    <script defer src="../assets/js/helpers/data-attr-helper.js"></script>
+    <script defer src="../assets/js/helpers/swiper-helper.js"></script>
+    <script defer src="../assets/js/helpers/anime-helper.js"></script>
+    <script defer src="../assets/js/helpers/typed-helper.js"></script>
+    <script defer src="../assets/js/uikit-components-bs.js"></script>
+
+    <!-- include app script -->
+    <script defer src="../assets/js/app-theme.js"></script>
+
+</body>
+
+</html>

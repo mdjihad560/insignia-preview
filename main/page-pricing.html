@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insignia</title>
+    <meta name="description" content="Full-featured, professional-looking software, saas and startup website template.">
+    <meta name="keywords" content="saas, saas template, site template, software, startup, digital product, html5, landing, marketing, bootstrap, uikit3, agency, ai, digital agency, it solutions, nodejs">
+    <link rel="canonical" href="https://unistudio.co/html/Insignia">
+    <meta name="theme-color" content="#178d72">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Insignia" />
+    <meta property="og:description" content="Full-featured, Professional-looking SaaS, Software and Startup Site Template." />
+    <meta property="og:url" content="https://unistudio.co/html/insignia/" />
+    <meta property="og:site_name" content="Insignia" />
+    <meta property="og:image:width" content="1180" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:image:type" content="image/png" />
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Insignia">
+    <meta name="twitter:description" content="Full-featured, Professional-looking SaaS, Software and Startup Site Template.">
+
+    <link rel="canonical" href="https://unistudio.co/html/insignia/" />
+
+    <!-- preload head styles -->
+    <link rel="preload" href="../assets/css/fonts.css" as="style">
+    <link rel="preload" href="../assets/css/unicons.min.css" as="style">
+    <link rel="preload" href="../assets/css/swiper-bundle.min.css" as="style">
+
+    <!-- preload footer scripts -->
+    <link rel="preload" href="../assets/js/libs/jquery.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/scrollmagic.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/swiper-bundle.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/anime.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/prettify.min.js" as="script">
+    <link rel="preload" href="../assets/js/libs/gsap.min.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/data-attr-helper.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/swiper-helper.js" as="script">
+    <link rel="preload" href="../assets/js/helpers/anime-helper.js" as="script">
+    <link rel="preload" href="../assets/js/uikit-components-bs.js" as="script">
+    <link rel="preload" href="../assets/js/app-theme.js" as="script">
+
+    <!-- app head for bootstrap core -->
+    <script src="../assets/js/app-head-bs.js"></script>
+
+    <!-- include uni-core components -->
+    <link rel="stylesheet" href="../assets/js/uni-core/css/uni-core.min.css">
+
+    <!-- include styles -->
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/unicons.min.css">
+    <link rel="stylesheet" href="../assets/css/prettify.min.css">
+    <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
+
+    <!-- include main style -->
+    <link rel="stylesheet" href="../assets/css/theme/main.purge.css">
+
+    <!-- include scripts -->
+    <script src="../assets/js/uni-core/js/uni-core-bundle.min.js"></script>
+</head>
+
+<body class="uni-body panel page-pricing text-gray-900 dark:bg-black dark:text-white">
+
+    <!--  Search modal -->
+    <div id="uc-search-modal" class="uc-modal-full uc-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog d-flex justify-center bg-white text-dark dark:bg-gray-900 dark:text-white" data-uc-height-viewport="">
+
+            <div class="uc-modal-close-full m-1 p-0 vstack gap-narrow text-center">
+                <button class="icon-3 btn btn-md btn-dark dark:bg-white dark:text-dark w-24px sm:w-32px h-24px sm:h-32px rounded-circle flex-1" type="button">
+                    <i class="unicon-close"></i>
+                </button>
+                <span class="ft-tertiary fs-7">ESC</span>
+            </div>
+
+            <div class="panel w-100 sm:w-500px px-2 py-10">
+                <h3 class="h4 sm:h2 text-center">What are you looking for?</h3>
+                <form class="hstack gap-1 mt-4 border-bottom p-narrow dark:border-gray-700" action="?">
+                    <span class="d-inline-flex justify-center items-center w-24px sm:w-40 h-24px sm:h-40px opacity-50"><i class="unicon-search icon-3"></i></span>
+                    <input type="search" name="q" class="form-control-plaintext ms-1 fs-6 sm:fs-5 w-full dark:text-white" placeholder="Type your keyword.." aria-label="Search" autofocus>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!--  Newsletter modal -->
+    <div id="uc-newsletter-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog w-800px bg-white text-dark dark:bg-gray-900 dark:text-white rounded-3 p-1 overflow-hidden">
+            <button class="uc-modal-close-default p-0 icon-3 btn border-0 dark:text-white dark:text-opacity-50 hover:text-primary hover:rotate-90 duration-150 transition-all" type="button">
+                <i class="unicon-close"></i>
+            </button>
+            <div class="row md:child-cols-6 col-match g-0">
+                <div class="d-none md:d-flex">
+                    <div class="position-relative w-100 ratio-1x1 rounded-2 overflow-hidden">
+                        <img class="media-cover" src="../assets/images/common/newsletter.jpg" alt="Newsletter image">
+                    </div>
+                </div>
+                <div>
+                    <div class="panel vstack self-center p-4 md:py-8 text-center">
+                        <h3 class="h3 md:h2">Subscribe to our Newsletter</h3>
+                        <p class="ft-tertiary">Join 10k+ people to get notified about new posts, news and updates.</p>
+                        <div class="panel mt-2 lg:mt-4">
+                            <form class="vstack gap-1">
+                                <input type="email" class="form-control form-control-sm w-full fs-6 bg-white dark:border-white dark:border-gray-700" placeholder="Your email address..">
+                                <button type="submit" class="btn btn-sm btn-primary">Sign up</button>
+                            </form>
+                            <p class="fs-7 mt-2">Do not worry we don't spam!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Acccount modal -->
+    <div id="uc-account-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-500px bg-gray-25 text-dark dark:bg-gray-800 dark:text-white rounded">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack gap-2 md:gap-4 text-center">
+                <ul class="account-tabs-nav nav-x justify-center h6 py-2 border-bottom d-none" data-uc-switcher="animation: uc-animation-slide-bottom-small, uc-animation-slide-top-small">
+                    <li><a href="#">Sign in</a></li>
+                    <li><a href="#">Sign up</a></li>
+                    <li><a href="#">Reset password</a></li>
+                    <li><a href="#">Terms of use</a></li>
+                </ul>
+                <div class="account-tabs-content uc-switcher px-3 lg:px-4 py-4 lg:py-8 m-0 lg:mx-auto vstack justify-center items-center">
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Log in</h4>
+                            <div class="panel vstack gap-4 w-100 sm:w-350px mx-auto">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Password" required>
+                                    <div class="hstack justify-between items-start text-start">
+                                        <div class="form-check text-start rtl:text-end">
+                                            <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" id="inputCheckRemember">
+                                            <label class="hstack justify-between form-check-label fs-7 sm:fs-6" for="inputCheckRemember">Remember me?</label>
+                                        </div>
+                                        <a href="#" class="uc-link" data-uc-switcher-item="2">Forgot password</a>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Log in</button>
+                                </form>
+                                <div class="panel">
+                                    <hr class="m-0">
+                                    <span class="position-absolute top-50 start-50 translate-middle p-1 fs-7 text-uppercase bg-white dark:bg-gray-800">Or</span>
+                                </div>
+                                <div class="hstack gap-2">
+                                    <a href="#google" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-google"></i>
+                                    </a>
+                                    <a href="#facebook" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-facebook"></i>
+                                    </a>
+                                    <a href="#x" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-x-filled"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Have no account yet? <a class="uc-link" href="#" data-uc-switcher-item="1">Sign up</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Create an account</h4>
+                            <div class="panel vstack gap-4 w-100 sm:w-350px mx-auto">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="text" placeholder="Full name" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Password" required>
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="password" placeholder="Re-enter Password" required>
+                                    <div class="hstack text-start">
+                                        <div class="form-check text-start rtl:text-end">
+                                            <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" required>
+                                            <label class="hstack justify-between form-check-label fs-7 sm:fs-6">I read and accept the <a href="#" class="uc-link ltr:ms-narrow rtl:me-narrow" data-uc-switcher-item="3">terms of use</a>. </label>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Sign up</button>
+                                </form>
+                                <div class="panel">
+                                    <hr class="m-0">
+                                    <span class="position-absolute top-50 start-50 translate-middle p-1 fs-7 text-uppercase bg-white dark:bg-gray-800">Or</span>
+                                </div>
+                                <div class="hstack gap-2">
+                                    <a href="#google" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-google"></i>
+                                    </a>
+                                    <a href="#facebook" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-facebook"></i>
+                                    </a>
+                                    <a href="#x" class="hstack items-center justify-center flex-1 gap-1 h-48px text-none rounded border border-gray-900 dark:border-white border-opacity-10">
+                                        <i class="icon icon-1 unicon-logo-x-filled"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Already have an account? <a class="uc-link" href="#" data-uc-switcher-item="0">Log in</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                            <h4 class="h5 lg:h4 m-0">Reset password</h4>
+                            <div class="panel w-100 sm:w-350px">
+                                <form class="vstack gap-2">
+                                    <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email" required>
+                                    <div class="form-check text-start rtl:text-end">
+                                        <input class="form-check-input rounded-0 dark:bg-gray-900 dark:text-white dark:border-gray-700" type="checkbox" id="inputCheckVerify" required>
+                                        <label class="form-check-label fs-7 sm:fs-6" for="inputCheckVerify">
+                                            <span>I'm not a robot</span>.
+                                        </label>
+                                    </div>
+                                    <button class="btn btn-primary btn-md text-white lg:mt-2" type="submit">Reset a password</button>
+                                </form>
+                            </div>
+                            <p class="fs-7 sm:fs-6 mt-2 sm:m-0">Remember your password? <a class="uc-link" href="#" data-uc-switcher-item="0">Log in</a></p>
+                        </div>
+                    </div>
+                    <div class="w-100">
+                        <div class="panel vstack justify-center items-center gap-2 sm:gap-4">
+                            <h4 class="h5 lg:h4 m-0">Terms of use</h4>
+                            <div class="page-content panel fs-6 text-start max-h-400px overflow-scroll">
+                                <p>Terms of use dolor sit amet consectetur, adipisicing elit. Recusandae provident ullam aperiam quo ad non corrupti sit vel quam repellat ipsa quod sed, repellendus adipisci, ducimus ea modi odio assumenda.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Disclaimers</h5>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Limitation on Liability</h5>
+                                <p>Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">Copyright Policy</h5>
+                                <p>Dolor sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                                <h5 class="h6 md:h5 mt-3 mb-1">General</h5>
+                                <p>Sit amet consectetur adipisicing elit. Sequi, cum esse possimus officiis amet ea voluptatibus libero! Dolorum assumenda esse, deserunt ipsum ad iusto! Praesentium error nobis tenetur at, quis nostrum facere excepturi architecto totam.</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta alias eaque modi ipsum sint iusto fugiat vero velit rerum.</p>
+                            </div>
+                            <p class="fs-7 sm:fs-6">Do you agree to our terms? <a class="uc-link" href="#" data-uc-switcher-item="1">Sign up</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Menu panel -->
+    <div id="uc-menu-panel" data-uc-offcanvas="overlay: true;">
+        <div class="uc-offcanvas-bar bg-white text-dark dark:bg-gray-900 dark:text-white">
+
+            <header class="uc-offcanvas-header hstack justify-between items-center pb-2 bg-white dark:bg-gray-900">
+                <div class="uc-logo">
+                    <a href="index.html" class="h5 text-none text-gray-900 dark:text-white">
+                        <img class="w-128px d-none dark:d-block" src="../assets/images/main-logo/logo-dark.svg" alt="Insignia">
+                        <img class="w-128px d-block dark:d-none" src="../assets/images/main-logo/logo-light.svg" alt="Insignia">
+                    </a>
+                </div>
+                <button class="uc-offcanvas-close rtl:end-auto rtl:start-0 m-1 mt-2 icon-3 btn border-0 dark:text-white dark:text-opacity-50 hover:text-primary hover:rotate-90 duration-150 transition-all" type="button">
+                    <i class="unicon-close"></i>
+                </button>
+            </header>
+
+            <div class="panel">
+                <form id="search-panel" class="form-icon-group vstack gap-1 mb-2" data-uc-sticky="">
+                    <input type="email" class="form-control form-control-sm fs-7 rounded-default" placeholder="Search..">
+                    <span class="form-icon text-gray">
+                        <i class="unicon-search icon-1"></i>
+                    </span>
+                </form>
+                <ul class="nav-y gap-narrow fw-medium fs-6" data-uc-nav>
+                    <li class="uc-parent">
+                        <a href="index.html">Home</a>
+                        <ul class="uc-nav-sub">
+                            <li><a href="index.html">Home 01</a></li>
+                            <li><a href="index-2.html">Home 02</a></li>
+                            <li><a href="index-3.html">Home 03</a></li>
+                            <li><a href="index-4.html">Home 04</a></li>
+                            <li><a href="index-5.html">Home 05</a></li>
+                            <li><a href="#">Home 06 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 07 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 08 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 09 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                            <li><a href="#">Home 10 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 bg-primary text-white dark:bg-secondary dark:text-primary border border-primary dark:border-secondary rounded-pill">Soon</span></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="page-features.html">Features</a></li>
+                    <li><a href="page-pricing.html">Pricing</a></li>
+                    <li><a href="page-about.html">About</a></li>
+                    <li><a href="page-career.html">Career</a></li>
+                    <li><a href="page-contact.html">Contact</a></li>
+                    <li class="uc-parent"><a href="#">Inner Pages</a>
+                        <ul class="uc-nav-sub" data-uc-nav="">
+                            <li class="uc-parent"><a href="blog.html">Blog</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="blog.html">Full Width</a></li>
+                                    <li><a href="blog-2cols.html">Grid 2 Cols</a></li>
+                                    <li><a href="blog-3cols.html">Grid 3 Cols</a></li>
+                                    <li><a href="blog-4cols.html">Grid 4 Cols</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="blog-details.html">Blog - detail</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="blog-details.html">Blog detail</a></li>
+                                    <li><a href="blog-details-2.html">Blog detail - v2</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="#">Useful pages</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="sign-up.html">Sign up</a></li>
+                                    <li><a href="sign-in.html">Sign in</a></li>
+                                    <li><a href="reset-password.html">Reset password</a></li>
+                                    <li><a href="404.html">404 page</a></li>
+                                    <li><a href="coming-soon.html">Coming soon</a></li>
+                                </ul>
+                            </li>
+                            <li class="uc-parent"><a href="#">Other pages</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="request-demo.html">Request demo</a></li>
+                                    <li><a href="request-demo-two.html">Request demo-2</a></li>
+                                    <li><a href="page-faq.html">FAQ</a></li>
+                                    <li><a href="page-terms.html">Terms of use</a></li>
+                                    <li><a href="page-privacy.html">Privacy policy</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="uc-parent"><a href="shop.html">Shop</a>
+                        <ul class="uc-nav-sub" data-uc-nav="">
+                            <li class="uc-parent"><a href="shop.html">Shop layouts</a>
+                                <ul class="uc-nav-sub">
+                                    <li><a href="shop.html">Shop 4 cols</a></li>
+                                    <li><a href="shop-3.html">Shop 3 cols</a></li>
+                                    <li><a href="shop-2.html">Shop 2 cols</a></li>
+                                    <li><a href="shop-sidebar.html">Shop with sidebar</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="shop-category.html">Archive category</a></li>
+                            <li><a href="shop-product-detail.html">Product detail</a></li>
+                            <li><a href="shop-product-detail-2.html">Product detail - v2</a></li>
+                            <li><a href="shop-cart.html">Cart</a></li>
+                            <li><a href="shop-cart-2.html">Cart - v2</a></li>
+                            <li><a href="shop-checkout.html">Checkout</a></li>
+                            <li><a href="shop-checkout-2.html">Checkout - v2</a></li>
+                            <li><a href="shop-order.html">Order confirmation</a></li>
+                        </ul>
+                    </li>
+                    <li class="hr opacity-10 my-1"></li>
+                    <li><a href="sign-up.html">Create an account</a></li>
+                    <li><a href="sign-in.html">Log in</a></li>
+                    <li><a href="https://themeforest.net/user/sweetheme/portfolio">Buy Template</a></li>
+                </ul>
+                <ul class="social-icons nav-x mt-4">
+                    <li>
+                        <a href="#"><i class="unicon-logo-medium icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-x-filled icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-instagram icon-2"></i></a>
+                        <a href="#"><i class="unicon-logo-pinterest icon-2"></i></a>
+                    </li>
+                </ul>
+                <div class="py-2 hstack gap-2 mt-4 bg-white dark:bg-gray-900" data-uc-sticky="position: bottom">
+                    <div class="vstack gap-1">
+                        <span class="fs-7 opacity-60">Select theme:</span>
+                        <div class="darkmode-trigger" data-darkmode-switch="">
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider fs-5"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--  Cart panel -->
+    <div id="uc-cart-panel" data-uc-offcanvas="overlay: true; flip: true;">
+        <div class="uc-offcanvas-bar bg-white text-dark dark:bg-gray-900 dark:text-white">
+
+            <button class="uc-offcanvas-close top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="mini-cart-content vstack justify-between panel h-100">
+                <div class="mini-cart-header">
+                    <h3 class="title h5 m-0 text-dark dark:text-white">Shopping cart</h3>
+                </div>
+                <div class="mini-cart-listing panel flex-1 my-4 overflow-scroll">
+                    <p class="alert alert-warning" hidden>Your cart empty!</p>
+                    <div class="panel vstack gap-3">
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-07.jpg" alt="Laptop Cover">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Laptop Cover"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Laptop Cover</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$24.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-08.jpg" alt="Disney Toys">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Disney Toys"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Disney Toys</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$5.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-09.jpg" alt="Screen Axe">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Screen Axe"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Screen Axe</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$19.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                        <div>
+                            <article class="product type-product panel">
+                                <div class="hstack gap-2">
+                                    <figure class="featured-image m-0 rounded ratio ratio-1x1 w-80px uc-transition-toggle overflow-hidden">
+                                        <img class="media-cover image uc-transition-scale-up uc-transition-opaque" src="../assets/images/common/products/img-10.jpg" alt="Airpods Pro">
+                                        <a href="shop-product-detail.html" class="position-cover" data-caption="Airpods Pro"></a>
+                                    </figure>
+                                    <div class="content vstack gap-narrow fs-6">
+                                        <h5 class="h6 m-0"><a class="text-none text-dark dark:text-white" href="shop-product-detail.html">Airpods Pro</a></h5>
+                                        <div class="hstack gap-narrow fs-7 opacity-50 text-dark dark:text-white">
+                                            <span class="qty">1</span> x <span class="price">$49.00</span>
+                                        </div>
+                                        <a href="#remove_from_cart" class="remove fs-7 text-dark dark:text-white">Remove</a>
+                                    </div>
+                                    <a href="#remove_from_cart" class="remove position-absolute top-0 end-0 btn p-0 hover:text-danger" hidden>
+                                        <i class="unicon-close icon-1"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="mini-cart-footer panel pt-3 border-top">
+                    <div class="panel vstack gap-3 justify-between">
+                        <div class="mini-cart-total hstack justify-between">
+                            <h5 class="h5 m-0 text-dark dark:text-white">Subtotal</h5>
+                            <b class="fs-5">$97.00</b>
+                        </div>
+                        <div class="mini-cart-actions vstack gap-1">
+                            <a href="shop-cart.html" class="btn btn-md btn-outline-gray-100 text-dark dark:text-white dark:border-gray-700 dark:hover:bg-gray-700">View cart</a>
+                            <a href="shop-checkout.html" class="btn btn-md btn-primary text-white dark:bg-secondary dark:text-primary">Checkout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--  Favorites modal -->
+    <div id="uc-favorites-panel" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-500px bg-white text-dark dark:bg-gray-800 dark:text-white rounded">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack justify-center items-center gap-2 text-center py-8">
+                <i class="icon icon-4 unicon-bookmark mb-2 text-primary dark:text-white"></i>
+                <h2 class="h4 md:h3 m-0">Your favorites</h2>
+                <p class="fs-5 opacity-60">You have not yet added any recipe to your favorites list.</p>
+                <a href="#" class="btn btn-md btn-outline-gray-100 text-dark dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 mt-2 uc-modal-close">Browse recipes</a>
+            </div>
+        </div>
+    </div>
+
+    <!--  Contact modal -->
+    <div id="uc-contact-modal" data-uc-modal="overlay: true">
+        <div class="uc-modal-dialog lg:max-w-650px bg-gray-25 text-dark dark:bg-gray-800 dark:text-white rounded-1-5">
+
+            <button class="uc-modal-close-default top-0 ltr:end-0 rtl:start-0 rtl:end-auto m-2 p-0 border-0 icon-2 lg:icon-3 btn btn-md dark:text-white transition-transform duration-150 hover:rotate-90" type="button">
+                <i class="unicon-close"></i>
+            </button>
+
+            <div class="panel vstack gap-2 md:gap-4 text-center">
+                <div class="panel cstack px-3 md:px-4 py-4 md:py-8 m-0 lg:mx-auto">
+                    <div class="panel vstack justify-center items-center gap-2 sm:gap-4 text-center">
+                        <h4 class="h5 lg:h4 m-0">Schedule your 15-minute demo now</h4>
+                        <div class="panel w-100 sm:w-350px md:w-500px mx-auto">
+                            <form class="vstack gap-2">
+                                <div class="vstack lg:hstack gap-2">
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="text" placeholder="Full name*" required>
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="text" placeholder="Last name*" required>
+                                </div>
+                                <div class="vstack lg:hstack gap-2">
+                                    <input class="form-control h-48px w-100 md:w-1/2 bg-white dark:border-white dark:text-dark" type="email" placeholder="Your email*" required>
+                                    <input class="form-control h-48px w-100 md:w-1/2 rtl:text-end bg-white dark:border-white dark:text-dark" type="tel" placeholder="Phone number*" required>
+                                </div>
+                                <input class="form-control h-48px w-full bg-white dark:border-white dark:text-dark" type="text" placeholder="Company name*" required>
+                                <textarea class="form-control min-h-150px w-full bg-white dark:border-white dark:text-dark" placeholder="Your message.."></textarea>
+                                <button class="btn btn-primary btn-md text-white mt-2" type="submit">Schedule my demo</button>
+                                <p class="fs-7 opacity-70 mt-2 text-center">We’ll tailor your demo to your immediate needs and answer all your questions. Get ready to see how it works!</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  Bottom Actions Sticky -->
+    <div class="backtotop-wrap position-fixed bottom-0 end-0 z-99 m-2 vstack">
+        <div class="darkmode-trigger cstack w-40px h-40px rounded-circle text-none bg-gray-100 dark:bg-gray-700 dark:text-white" data-darkmode-toggle="">
+            <label class="switch">
+                <span class="sr-only">Dark mode toggle</span>
+                <input type="checkbox">
+                <span class="slider fs-5"></span>
+            </label>
+        </div>
+        <a class="btn btn-sm bg-primary text-white w-40px h-40px rounded-circle" href="to_top" data-uc-backtotop>
+            <i class="icon-2 unicon-chevron-up"></i>
+        </a>
+    </div>
+
+    <!-- Header start -->
+    <header class="uc-header uc-navbar-sticky-wrap z-999 " style="--uc-nav-height: 80px" data-uc-sticky="start: 100vh; show-on-up: true; animation: uc-animation-slide-top; sel-target: .uc-navbar-container; cls-active: uc-navbar-sticky; cls-inactive: uc-navbar-transparent; end: !*;">
+        <nav class="uc-navbar-container uc-navbar-float ft-tertiary z-1" data-anime="translateY: [-40, 0]; opacity: [0, 1]; easing: easeOutExpo; duration: 750; delay: 0;">
+            <div class="container sm:max-w-xl xl:max-w-2xl">
+                <div class="uc-navbar min-h-64px lg:min-h-80px text-dark dark:text-white" data-uc-navbar="mode: click; animation: uc-animation-slide-top-small; duration: 150;">
+                    <div class="uc-navbar-left">
+                        <a class="light-logo text-none d-block dark:d-none" href="index.html">
+                            <img class="w-150px" src="../assets/images/main-logo/logo-light.svg" alt="Insignia">
+                        </a>
+                        <a class="dark-logo d-none dark:d-block" href="index.html">
+                            <img class="w-150px" src="../assets/images/main-logo/logo-dark.svg" alt="Insignia">
+                        </a>
+                    </div>
+                    <div class="uc-navbar-center">
+                        <ul class="uc-navbar-nav gap-3 xl:gap-4 d-none lg:d-flex fw-semibold">
+                            <li><a href="page-features.html">Features</a></li>
+                            <li><a href="page-integrations.html">Integrations</a></li>
+                            <li><a href="page-about.html">About</a></li>
+                            <li><a href="page-pricing.html">Pricing</a></li>
+                            <li><a href="page-contact.html">Contact</a></li>
+                            <li>
+                                <a href="#">More <span data-uc-navbar-parent-icon></span></a>
+                                <div class="uc-navbar-dropdown" data-uc-drop="mode: click; offset: 0; boundary: !.uc-navbar; stretch: x; animation: uc-animation-slide-top-small; duration: 150;">
+                                    <div class="uc-drop-grid row child-cols g-4" data-uc-grid>
+                                        <div>
+                                            <div class="uc-drop-grid row child-cols g-4" data-uc-grid>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Main Pages</li>
+                                                        <li><a href="index.html">Home 01</a></li>
+                                                        <li><a href="index-2.html">Home 02</a></li>
+                                                        <li><a href="index-3.html">Home 03</a></li>
+                                                        <li><a href="index-4.html">Home 04</a></li>
+                                                        <li><a href="index-5.html">Home 05</a></li>
+                                                        <li><a href="#">Home 06 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 07 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 08 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 09 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                        <li><a href="#">Home 10 <span class="fw-bold text-gray-400 dark:text-white fs-8 ms-1 px-1 border rounded-pill">Soon</span></a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Inner Pages</li>
+                                                        <li><a href="page-features.html">Features</a></li>
+                                                        <li><a href="page-pricing.html">Pricing</a></li>
+                                                        <li><a href="page-integrations.html">Integrations</a></li>
+                                                        <li><a href="single-integration.html">Single Integrations</a></li>
+                                                        <li><a href="page-about.html">About</a></li>
+                                                        <li><a href="page-career.html">Career</a></li>
+                                                        <li><a href="page-team.html">Team</a></li>
+                                                        <li><a href="page-career-detail.html">Job details</a></li>
+                                                        <li><a href="page-contact.html">Contact</a></li>
+                                                        <li><a href="page-contact-2.html">Contact v2</a></li>
+                                                        <li><a href="page-services.html">Services</a></li>
+                                                        <li><a href="page-service-detail.html">Services details</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">CMS Pages</li>
+                                                        <li><a href="blog.html">Modern</a></li>
+                                                        <li><a href="blog-classic.html">Classic</a></li>
+                                                        <li><a href="blog-2cols.html">Grid 2 cols</a></li>
+                                                        <li><a href="blog-3cols.html">Grid 3 cols</a></li>
+                                                        <li><a href="blog-4cols.html">Grid 4 cols</a></li>
+                                                        <li><a href="blog-category.html">Category</a></li>
+                                                        <li><a href="blog-author.html">Author</a></li>
+                                                        <li><a href="blog-details.html">Blog single</a></li>
+                                                        <li><a href="blog-details-2.html">Blog single v2</a></li>
+                                                        <li><a href="blog-details-3.html">Blog single v3</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Shop Pages</li>
+                                                        <li><a href="shop.html">Grid 4 cols</a></li>
+                                                        <li><a href="shop-3.html">Grid 3 cols</a></li>
+                                                        <li><a href="shop-2.html">Grid 2 cols</a></li>
+                                                        <li><a href="shop-sidebar.html">Shop sidebar</a></li>
+                                                        <li><a href="shop-product-detail.html">Product detail</a></li>
+                                                        <li><a href="shop-product-detail-2.html">Product detail v2</a></li>
+                                                        <li><a href="shop-cart.html">Cart</a></li>
+                                                        <li><a href="shop-cart-2.html">Cart v2</a></li>
+                                                        <li><a href="shop-checkout.html">Checkout</a></li>
+                                                        <li><a href="shop-checkout-2.html">Checkout v2</a></li>
+                                                        <li><a href="shop-order.html">Order confirmation</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div>
+                                                    <ul class="uc-nav uc-navbar-dropdown-nav">
+                                                        <li class="uc-nav-header">Other pages</li>
+                                                        <li><a href="sign-in.html">Sign in</a></li>
+                                                        <li><a href="sign-in-2.html">Sign in v2</a></li>
+                                                        <li><a href="sign-up.html">Sign up</a></li>
+                                                        <li><a href="sign-up-2.html">Sign up v2</a></li>
+                                                        <li><a href="reset-password.html">Reset password</a></li>
+                                                        <li><a href="reset-password-2.html">Reset password v2</a></li>
+                                                        <li><a href="request-demo.html">Request demo</a></li>
+                                                        <li><a href="request-demo-two.html">Request demo-2</a></li>
+                                                        <li><a href="404.html">404</a></li>
+                                                        <li><a href="coming-soon.html">Coming Soon</a></li>
+                                                        <li><a href="page-faq.html">Faq</a></li>
+                                                        <li><a href="page-terms.html">Terms of service</a></li>
+                                                        <li><a href="page-privacy.html">Privacy policy</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-3">
+                                            <div class="panel w-100 overflow-hidden">
+                                                <div class="ratio ratio-3x4 overflow-hidden rounded">
+                                                    <img src="../assets/images/template/menu-banner.jpg" alt="Let's build anything with Insignia!">
+                                                    <a class="position-cover" href="#" target="_blank"></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="uc-navbar-right">
+                        <ul class="uc-navbar-nav gap-3 xl:gap-4 d-none lg:d-flex fw-semibold ltr:ms-2 ltr:xl:ms-4 rtl:me-2 rtl:xl:me-4">
+                            <li>
+                                <div class="uc-navbar-dropdown p-3 w-300px ft-primary text-unset fs-6 fw-semibold p-0 hide-scrollbar rounded-2 overflow-hidden" data-uc-drop="mode: click; offset: 0; boundary: !.uc-navbar; animation: uc-animation-slide-top-small; duration: 150;">
+                                    <p class="fs-7">Insignia offers a comprehensive suite of tools that cover all aspects of your business.</p>
+                                    <form class="vstack gap-1 my-2">
+                                        <input class="form-control form-control-sm fs-7 w-full bg-gray-25 dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="text" placeholder="Full name" required>
+                                        <input class="form-control form-control-sm fs-7 w-full bg-gray-25 dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="email" placeholder="Your email" required>
+                                        <div class="hstack items-center justify-between mt-1">
+                                            <div class="form-check m-0">
+                                                <input id="header_request_demo_application" class="form-check-input rounded bg-white dark:bg-opacity-0 dark:text-white dark:border-gray-300 dark:border-opacity-30" type="checkbox" required>
+                                                <label for="header_request_demo_application" class="hstack justify-between form-check-label fw-semibold fs-7">I read and agree to <a href="page-terms.html" class="uc-link text-underline ltr:ms-narrow rtl:me-narrow dark:text-secondary">terms</a>.</label>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary dark:bg-secondary dark:text-primary btn-sm text-white mt-1" type="submit">Request a demo</button>
+                                    </form>
+                                    <p class="fs-7">We care about your data in our <a href="page-privacy.html" class="uc-link text-underline dark:text-secondary">privacy policy</a>.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a class="btn btn-md bg-primary text-white dark:bg-white dark:text-primary border-0 text-white text-none d-none lg:d-inline-flex" href="sign-up.html">create an account
+                            <i class="icon lg:icon-1 unicon unicon-user-avatar"></i>
+                        </a>
+                        <a class="d-block lg:d-none" href="#uc-menu-panel" data-uc-navbar-toggle-icon data-uc-toggle></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Header end -->
+
+    <!-- Wrapper start -->
+    <div id="wrapper" class="wrap">
+
+        <!-- Header start -->
+        <div id="hero_header" class="hero-header hero-seven-scene section panel overflow-hidden">
+            <div class="section-outer panel py-6 lg:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="panel section-inner d-flex flex-column items-center justify-center gap-4 mt-8" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                        <div class="crown position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/crown.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="cart position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/cart.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="dollar position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/dollar.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="euro position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/euro.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="earth position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/earth.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="cube position-absolute d-none xl:d-block">
+                            <img src="../assets/images/icons/cube.svg" alt="icon" data-uc-svg>
+                        </div>
+                        <div class="panel" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                            <div class="panel vstack justify-center gap-6 text-center max-w-950px">
+                                <div class="panel vstack items-center">
+                                    <h1 class="display-3 md:display-2 lg:display-1 text-inherit"><span class="text-secondary">Flexible</span> rates that grow with your <span class="text-secondary">success.</span></h1>
+                                    <p class="fs-4 text-inherit lg:w-800px">Choose a plan that fits your business today and scales with you tomorrow. Our flexible pricing adapts to your growth, so you only pay for what you needs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-content panel  mt-5 lg:mt-7 xl:mt-9">
+                        <div class="row child-cols-12 sm:child-cols-6 xl:child-cols-4 col-match justify-center g-2 lg:g-4" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 400});">
+                            <div>
+                                <div class="p-2 sm:p-4 rounded bg-primary-25 dark:bg-gray-900">
+                                    <header class="tier-header vstack gap-2 items-start">
+                                        <img class="w-56px text-secondary" src="../assets/images/icons/flame.svg" alt="icon-svg" data-uc-svg>
+                                        <div class="panel mt-3 vstack gap-2">
+                                            <h5 class="h2 m-0 text-inherit">Individuel plan</h5>
+                                            <div class="d-flex gap-narrow items-end mt-1">
+                                                <h3 class="display-3 price m-0 text-inherit">$49</h3>
+                                                <span class="h6 lg:h3 m-0 pb-narrow text-inherit">/ mo</span>
+                                            </div>
+                                        </div>
+                                    </header>
+                                    <footer class="tier-footer vstack gap-1 items-start mt-3">
+                                        <a class="btn btn-md  bg-primary text-white dark:bg-white dark:text-primary rounded w-100" href="sign-up.html">
+                                            <span class="">Sign up now</span>
+                                        </a>
+                                        <p class="desc my-1">Additional information can be added here</p>
+                                    </footer>
+                                    <div class="tier-body rounded border p-3 my-1 bg-white dark:text-white">
+                                        <ul class="nav-y gap-2 text-start">
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Up to 10 individual users</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Basic reporting and analytics</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Project Management</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">20GB individual data each user</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Basic chat and email support</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="p-2 sm:p-4 rounded bg-primary text-white">
+                                    <span class="badge fs-7 position-absolute top-0 end-0 fw-bold text-primary my-3 mx-3 bg-yellow-400">Most popular</span>
+                                    <header class="tier-header vstack gap-2 items-start">
+                                        <img class="w-56px text-secondary" src="../assets/images/icons/rocket.svg" alt="icon-svg" data-uc-svg>
+                                        <div class="panel mt-3 vstack gap-2">
+                                            <h5 class="h2 m-0 text-inherit">Team plan</h5>
+                                            <div class="d-flex gap-narrow items-end mt-1">
+                                                <h3 class="display-3 price m-0 text-inherit">$79</h3>
+                                                <span class="h6 lg:h3 m-0 pb-narrow text-inherit">/ mo</span>
+                                            </div>
+                                        </div>
+                                    </header>
+                                    <footer class="tier-footer vstack gap-1 items-start mt-3">
+                                        <a class="btn btn-md bg-white dark:bg-secondary text-primary bg-primary text-white dark:bg-white dark:text-primary rounded w-100" href="sign-up.html">
+                                            <span class="text-primary">Sign up now</span>
+                                        </a>
+                                        <p class="desc my-1">Additional information can be added here</p>
+                                    </footer>
+                                    <div class="tier-body rounded border p-3 my-1 bg-white dark:bg-primary-800 dark:text-white">
+                                        <ul class="nav-y gap-2 text-start">
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white dark:bg-secondary dark:text-primary"></i>
+                                                <span class="d-inline text-primary dark:text-white">Access to all <b>Basic</b> features</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white dark:bg-secondary dark:text-primary"></i>
+                                                <span class="d-inline text-primary dark:text-white">200+ integrations</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white dark:bg-secondary dark:text-primary"></i>
+                                                <span class="d-inline text-primary dark:text-white">Unlimited team workspaces</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white dark:bg-secondary dark:text-primary"></i>
+                                                <span class="d-inline text-primary dark:text-white">Approval workflows</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white dark:bg-secondary dark:text-primary"></i>
+                                                <span class="d-inline text-primary dark:text-white">Salesforce integration*</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="p-2 sm:p-4 rounded bg-primary-25 dark:bg-gray-900">
+                                    <header class="tier-header vstack gap-2 items-start">
+                                        <img class="w-56px text-secondary" src="../assets/images/icons/diamond.svg" alt="icon-svg" data-uc-svg>
+                                        <div class="panel mt-3 vstack gap-2">
+                                            <h5 class="h2 m-0 text-inherit">Agency plan</h5>
+                                            <div class="d-flex gap-narrow items-end mt-1">
+                                                <h3 class="display-3 price m-0 text-inherit">$199</h3>
+                                                <span class="h6 lg:h3 m-0 pb-narrow text-inherit">/ mo</span>
+                                            </div>
+                                        </div>
+                                    </header>
+                                    <footer class="tier-footer vstack gap-1 items-start mt-3">
+                                        <a class="btn btn-md  bg-primary text-white dark:bg-white dark:text-primary rounded w-100" href="sign-up.html">
+                                            <span class="">Sign up now</span>
+                                        </a>
+                                        <p class="desc my-1">Additional information can be added here</p>
+                                    </footer>
+                                    <div class="tier-body rounded border p-3 my-1 bg-white dark:text-white">
+                                        <ul class="nav-y gap-2 text-start">
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Access to all <b>Business</b> features</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Unlimited files uploads</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Real-time team collaboration</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">SSO support and custom user roles</span>
+                                            </li>
+                                            <li class="hstack items-start gap-1 ">
+                                                <i class="cstack w-24px h-24px rounded-circle unicon-checkmark fw-bold bg-primary text-white"></i>
+                                                <span class="d-inline dark:text-dark">Bulk send & Forms</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header end -->
+
+        <!-- Section start -->
+        <div id="section_key_features" class="section-key-features section panel bg-primary-25 dark:bg-gray-900 overflow-hidden">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="panel vstack items-center gap-2 xl:gap-3 mb-4 sm:mb-8 xl:mb-9 sm:max-w-600px xl:max-w-800px mx-auto text-center">
+                            <h2 class="display-4 sm:display-3 xl:display-2 m-0">Why <span class="text-secondary">Insignia ?</span></h2>
+                        </div>
+                    </div>
+                    <div class="section-content panel text-center">
+                        <div class="row child-cols-12 sm:child-cols-6 lg:child-cols-4 g-6 sm:gx-3 sm:gy-6 xl:gx-4 xl:gy-8" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 400});">
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-01.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">Autofill</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Save time with smart autofill that completes repetitive details instantly and reduces manual input.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-02.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">Always learning</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Our system adapts and improves continuously, ensuring better accuracy and smarter suggestions over time.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-03.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">Easy importing</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Seamlessly bring in your data from spreadsheets, apps, or files without hassle or formatting issues.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-04.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">File flexibility</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Work with multiple file types effortlessly—whether it’s CSV, XLSX, or custom formats.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-05.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">Single collaborate</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Collaborate in real time with your team on one unified platform without losing track of updates.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="integrations-item panel vstack justify-between gap-3">
+                                    <div>
+                                        <img class="image w-48px h-48px" src="../assets/images/icons/pricing/icon-06.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="vstack gap-2">
+                                            <div class="panel vstack gap-2">
+                                                <h5 class="display-5 m-0">Export just a click</h5>
+                                                <p class="fs-5 xl:fs-4 text-gray-500 dark:text-gray-100">Download your data or reports instantly in the format you need—ready to share or present.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="section_analytics" class="section-analytics section panel overflow-hidden">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="panel vstack gap-2 xl:gap-3 mb-4 sm:mb-8 xl:mb-9 sm:max-w-600px xl:max-w-800px">
+                            <h2 class="display-4 sm:display-3 xl:display-2 m-0">Easily explore the most accurate <span class="text-secondary">Insignia</span> data !</h2>
+                        </div>
+                    </div>
+                    <div class="section-content panel text-center">
+                        <div class="row child-cols-12 sm:child-cols-6 lg:child-cols-3 g-6 sm:gx-3 sm:gy-6 xl:gx-4 xl:gy-8" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 400});">
+                            <div>
+                                <div class="analytics-item panel vstack justify-between border rounded p-4 h-350px bg-primary text-white">
+                                    <div class="panel w-72px h-72px cstack rounded-circle bg-white text-secondary">
+                                        <img class="image w-32px h-32px" src="../assets/images/icons/pricing/users.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="panel vstack gap-2 text-start">
+                                            <h5 class="display-2 m-0 text-inherit text-white">265M</h5>
+                                            <p class="fs-5 xl:fs-4">Total Global Contacts</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="analytics-item panel vstack justify-between border rounded p-4 h-350px hover:bg-primary hover:text-white">
+                                    <div class="panel w-72px h-72px cstack rounded-circle bg-primary-25 text-primary">
+                                        <img class="image w-32px h-32px" src="../assets/images/icons/pricing/user-circle.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="panel vstack gap-2 text-start">
+                                            <h5 class="display-2 m-0 text-inherit ">+82M</h5>
+                                            <p class="fs-5 xl:fs-4">Total Global Contacts</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="analytics-item panel vstack justify-between border rounded p-4 h-350px hover:bg-primary hover:text-white">
+                                    <div class="panel w-72px h-72px cstack rounded-circle bg-primary-25 text-primary">
+                                        <img class="image w-32px h-32px" src="../assets/images/icons/pricing/mail-fast.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="panel vstack gap-2 text-start">
+                                            <h5 class="display-2 m-0 text-inherit ">99.2%</h5>
+                                            <p class="fs-5 xl:fs-4">Email Accuracy</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="analytics-item panel vstack justify-between border rounded p-4 h-350px hover:bg-primary hover:text-white">
+                                    <div class="panel w-72px h-72px cstack rounded-circle bg-primary-25 text-primary">
+                                        <img class="image w-32px h-32px" src="../assets/images/icons/pricing/broadcast.svg" alt="brand logo">
+                                    </div>
+                                    <div class="panel">
+                                        <div class="panel vstack gap-2 text-start">
+                                            <h5 class="display-2 m-0 text-inherit ">+24K</h5>
+                                            <p class="fs-5 xl:fs-4">Intent Signals</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel vstack items-center gap-4 text-center mt-8" data-anime="translateY: [80, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 650;">
+                            <h4 class="h4 m-0">Trusted by customer-obsessed innovators</h4>
+                            <div class="brands panel">
+                                <div class="row child-cols-4 sm:child-cols items-center justify-center text-center g-2 sm:g-6 xl:g-9">
+                                    <div>
+                                        <img class="dark:d-none" src="../assets/images/brands/brand-01.svg" alt="Alphawave">
+                                        <img class="d-none dark:d-block" src="../assets/images/brands/brand-dark-01.svg" alt="Alphawave">
+                                    </div>
+                                    <div>
+                                        <img class="dark:d-none" src="../assets/images/brands/brand-02.svg" alt="Railspeed">
+                                        <img class="d-none dark:d-block" src="../assets/images/brands/brand-dark-02.svg" alt="Railspeed">
+                                    </div>
+                                    <div>
+                                        <img class="dark:d-none" src="../assets/images/brands/brand-03.svg" alt="Lightspeed">
+                                        <img class="d-none dark:d-block" src="../assets/images/brands/brand-dark-03.svg" alt="Lightspeed">
+                                    </div>
+                                    <div>
+                                        <img class="dark:d-none" src="../assets/images/brands/brand-04.svg" alt="Eclipseful">
+                                        <img class="d-none dark:d-block" src="../assets/images/brands/brand-dark-04.svg" alt="Eclipseful">
+                                    </div>
+                                    <div>
+                                        <img class="dark:d-none" src="../assets/images/brands/brand-05.svg" alt="Spherule">
+                                        <img class="d-none dark:d-block" src="../assets/images/brands/brand-dark-05.svg" alt="Spherule">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="pricing_compare" class="pricing-compare section panel">
+            <div class="section-outer panel pb-4 md:pb-6 xl:pb-10">
+                <div class="container sm:max-w-xl xl:max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -200; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});">
+                        <div class="panel vstack items-center gap-2 xl:gap-3 mb-4 sm:mb-8 xl:mb-9 sm:max-w-600px xl:max-w-800px mx-auto text-center pricing-header-mobile">
+                            <h2 class="display-4 sm:display-3 xl:display-2 m-0">Easy plans for <span class="text-secondary">businesses</span> of any size !</h2>
+                        </div>
+                        <div class="panel p-2 border rounded lg:rounded-2 dark:border-gray-600 dark:bg-black pricing-table-wrapper">
+                            <table class="uc-table uc-table-divider pricing-table-responsive">
+                                <thead class="table-head sticky-top z-1 bg-white dark:bg-black text-dark dark:text-white pricing-thead">
+                                    <tr class="table-row border-white dark:border-gray-900">
+                                        <th class="table-header-cell pricing-first-col" scope="row">
+                                            <div class="text-transparent"><span>Nom du forfait</span></div>
+                                        </th>
+                                        <th class="table-header-cell w-1/5 pricing-plan-col" scope="col" id="plan-1">
+                                            <div class="title">
+                                                <div class="h5 lg:display-5 pricing-plan-title"><span>Basic</span></div>
+                                            </div>
+                                        </th>
+                                        <th class="table-header-cell w-1/5 pricing-plan-col" scope="col" id="plan-2">
+                                            <div class="title">
+                                                <div class="h5 lg:display-5 pricing-plan-title"><span>Pro</span></div>
+                                            </div>
+                                        </th>
+                                        <th class="table-header-cell w-1/5 pricing-plan-col" scope="col" id="plan-3">
+                                            <div class="title">
+                                                <div class="h5 lg:display-5 pricing-plan-title"><span>Business</span></div>
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody class="table-body">
+                                    <tr class="table-row table-heading bg-primary-25 dark:bg-gray-800 border-white dark:border-gray-900 pricing-section-heading">
+                                        <th colspan="4" scope="colgroup">
+                                            <div class="h6 m-0 text-dark dark:text-secondary pricing-section-title"><span>Overview</span></div>
+                                        </th>
+                                    </tr>
+                                    <tr class="table-row border-white dark:border-gray-900 pricing-row">
+                                        <th scope="row" class="pricing-feature-cell">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Users</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">1 user</span></div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">5 users</span></div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">Unlimited users</span></div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Tracking & notifications</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Real-time analytics</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th scope="row" class="pricing-feature-cell">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Files uploads</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">1GB</span></div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">5GB</span></div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div><span class="pricing-value-text">Unlimited</span></div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">CRM and Zapier integrations</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Unlimited team workspaces</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">SSO support</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                                <tbody class="table-body">
+                                    <tr class="table-row table-heading bg-primary-25 dark:bg-gray-800 border-white dark:border-gray-900 pricing-section-heading">
+                                        <th colspan="4" scope="colgroup">
+                                            <div class="h6 m-0 text-dark dark:text-white pricing-section-title"><span>Reporting and analytics</span></div>
+                                        </th>
+                                    </tr>
+                                    <tr class="table-row border-white dark:border-gray-900 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Email Template Builder</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Landing Page Builder</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Reporting & analytics</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-dark dark:bg-white bg-opacity-10 pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">E-commerce and retail</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="table-row border-gray-100 dark:border-gray-600 pricing-row">
+                                        <th class="pricing-feature-cell" scope="row">
+                                            <div class="hstack gap-1 justify-start pricing-feature-content">
+                                                <span class="fs-5 fw-bold text-dark dark:text-white pricing-feature-text">Large Community</span>
+                                                <div data-uc-tooltip="The number of users of each plan." tabindex="0" aria-expanded="false" role="tooltip">
+                                                    <i class="icon icon-narrow unicon-information-filled mt-px"></i>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                        <td class="pricing-value-cell">
+                                            <div>
+                                                <span class="cstack w-24px h-24px rounded-circle bg-primary text-white dark:bg-secondary dark:text-dark pricing-check-icon">
+                                                    <i class="icon-narrow unicon-checkmark fw-bold"></i>
+                                                </span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Section end -->
+
+        <!-- Section start -->
+        <div id="section_clients" class="section-clients section panel overflow-hidden swiper-parent">
+            <div class="section-outer panel">
+                <div class="container max-w-2xl">
+                    <div class="section-inner panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                        <div class="panel vstack sm:hstack justify-between sm:items-end gap-4">
+                            <div class="panel sm:w-500px md:w-400px lg:w-700px">
+                                <h1 class="display-4 sm:display-3 md:display-4 lg:display-3 xl:display-2 m-0">Clients love our seamless <span class="text-secondary">company</span></h1>
+                            </div>
+                            <div class="panel hstack items-end gap-1 xl:gap-2 sm:d-flex" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 800;">
+                                <a href="#" class="swiper-nav swiper-nav-prev btn bg-primary text-white dark:bg-secondary dark:text-primary w-48px h-48px xl:w-56px xl:h-56px rounded">
+                                    <span class="icon-2 unicon-arrow-left"></span>
+                                </a>
+                                <a href="#" class="swiper-nav swiper-nav-next btn bg-primary text-white dark:bg-secondary dark:text-primary w-48px h-48px xl:w-56px xl:h-56px rounded">
+                                    <span class="icon-2 unicon-arrow-right"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-content panel expand-container mt-6 lg:mt-7 xl:mt-9 ms-0" data-anime="onview: -100; targets: >*; translateX: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 800;">
+                        <div class="swiper" data-uc-swiper="items: 1.7; gap: 16; loop: true; next: .swiper-nav-next; prev: .swiper-nav-prev;" data-uc-swiper-s="items: 2.2; gap: 24;" data-uc-swiper-m="items: 2.22; gap: 24;" data-uc-swiper-l="items: 3.20; gap: 32;">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="panel bg-primary-25 dark:bg-gray-900 p-3 sm:p-5 rounded items-center">
+                                        <div class="row g-5 col-match">
+                                            <div class="sm:col-7 order-2 sm:order-1">
+                                                <div class="panel vstack gap-3 sm:gap-4">
+                                                    <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                                    <p class="fs-5">Insignia customer service is exceptional. It's rare to find someone as dedicated as he is to ensuring customer satisfaction.</p>
+                                                    <div class="panel vstack gap-1">
+                                                        <h6 class="display-6 m-0">Lucas Rivera</h6>
+                                                        <span class="fs-6">Senior Project Manager at TechNova</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col order-1 sm:order-2">
+                                                <div class="panel">
+                                                    <figure class="featured-image m-0 rounded ratio ratio-3x2 sm:ratio-16x9 rounded overflow-hidden h-100 ">
+                                                        <img class="media-cover image " src="../assets/images/avatars/01.jpg" alt="image">
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="panel bg-primary-25 dark:bg-gray-900 p-3 sm:p-5 rounded items-center">
+                                        <div class="row g-5 col-match">
+                                            <div class="sm:col-7 order-2 sm:order-1">
+                                                <div class="panel vstack gap-3 sm:gap-4">
+                                                    <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                                    <p class="fs-5">Working with Insignia has been a pleasure. Their attention to detail and quick responses show how much they care about their clients.</p>
+                                                    <div class="panel vstack gap-1">
+                                                        <h6 class="display-6 m-0">Watson Rodriguez</h6>
+                                                        <span class="fs-6">Head of Growth - At Nexify</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col order-1 sm:order-2">
+                                                <div class="panel">
+                                                    <figure class="featured-image m-0 rounded ratio ratio-3x2 sm:ratio-16x9 rounded overflow-hidden h-100 ">
+                                                        <img class="media-cover image " src="../assets/images/avatars/02.jpg" alt="image">
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="panel bg-primary-25 dark:bg-gray-900 p-3 sm:p-5 rounded items-center">
+                                        <div class="row g-5 col-match">
+                                            <div class="sm:col-7 order-2 sm:order-1">
+                                                <div class="panel vstack gap-3 sm:gap-4">
+                                                    <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                                    <p class="fs-5">Insignia’s team goes above and beyond. Their professionalism and commitment to solving issues quickly make them stand out.</p>
+                                                    <div class="panel vstack gap-1">
+                                                        <h6 class="display-6 m-0">Ethan Collins</h6>
+                                                        <span class="fs-6">Marketing Director at Finexa</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col order-1 sm:order-2">
+                                                <div class="panel">
+                                                    <figure class="featured-image m-0 rounded ratio ratio-3x2 sm:ratio-16x9 rounded overflow-hidden h-100 ">
+                                                        <img class="media-cover image " src="../assets/images/avatars/03.jpg" alt="image">
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="panel bg-primary-25 dark:bg-gray-900 p-3 sm:p-5 rounded items-center">
+                                        <div class="row g-5 col-match">
+                                            <div class="sm:col-7 order-2 sm:order-1">
+                                                <div class="panel vstack gap-3 sm:gap-4">
+                                                    <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                                    <p class="fs-5">I’m impressed by Insignia’s dedication. They truly listen to client needs and always deliver solutions that exceed expectations.</p>
+                                                    <div class="panel vstack gap-1">
+                                                        <h6 class="display-6 m-0">Noah Anderson</h6>
+                                                        <span class="fs-6">Growth Strategist at AlphaCore</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col order-1 sm:order-2">
+                                                <div class="panel">
+                                                    <figure class="featured-image m-0 rounded ratio ratio-3x2 sm:rati-16x9 rounded overflow-hidden h-100 ">
+                                                        <img class="media-cover image " src="../assets/images/avatars/08.jpg" alt="image">
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="panel bg-primary-25 dark:bg-gray-900 p-3 sm:p-5 rounded items-center">
+                                        <div class="row g-5 col-match">
+                                            <div class="sm:col-7 order-2 sm:order-1">
+                                                <div class="panel vstack gap-3 sm:gap-4">
+                                                    <img class="text-yellow-400 w-150px" src="../assets/images/common/stars-rating.svg" alt="Rating Insignia" data-uc-svg>
+                                                    <p class="fs-5">The Insignia support team is outstanding. They’re responsive, knowledgeable, and genuinely committed to helping customers.</p>
+                                                    <div class="panel vstack gap-1">
+                                                        <h6 class="display-6 m-0">Mason Lee</h6>
+                                                        <span class="fs-6">Product Manager at CloudSphere</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col order-1 sm:order-2">
+                                                <div class="panel">
+                                                    <figure class="featured-image m-0 rounded ratio ratio-3x2 sm:ratio-16x9 rounded overflow-hidden h-100 ">
+                                                        <img class="media-cover image " src="../assets/images/avatars/06.jpg" alt="image">
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section End -->
+
+        <!-- Section start -->
+        <div id="section_faq" class="section-faq section panel">
+            <div class="section-outer panel py-6 lg:py-8 xl:py-10">
+                <div class="container lg:max-w-lg">
+                    <div class="section-inner panel" data-anime="onview: -200; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: anime.stagger(100, {start: 200});">
+                        <div class="panel vstack items-center gap-2 xl:gap-3 mb-4 sm:mb-8 xl:mb-9 sm:max-w-600px lg:max-w-800px mx-auto text-center">
+                            <h2 class="display-4 sm:display-3 lg:display-2 m-0">Frequently asked <span class="text-secondary">questions !</span></h2>
+                        </div>
+                        <div class="section-content panel" data-anime="onview: -100; targets: >*; translateY: [48, 0]; opacity: [0, 1]; easing: spring(1, 80, 10, 0); duration: 450; delay: anime.stagger(100, {start: 100});">
+                            <ul class="uc-accordion gap-1 max-w-md xl:max-w-lg mx-auto" data-uc-accordion="targets: > li; multiple: false;">
+                                <li class="panel p-2 md:p-3 lg:p-4 bg-primary-25 dark:bg-gray-900 rounded uc-open">
+                                    <a class="uc-accordion-title h6 md:h5 lg:display-6 fw-bold pe-4" href="#">1.How can Insignia’s App benefit my team ?</a>
+                                    <div class="uc-accordion-content lg:fs-5 opacity-70">
+                                        <p>Our platform typically helps teams save 5-10 hours per week by automating routine tasks, reducing context switching, and centralizing collaboration. Customers report improved productivity, fewer errors in repetitive processes, and better team coordination.</p>
+                                    </div>
+                                </li>
+                                <li class="panel p-2 md:p-3 lg:p-4 bg-primary-25 dark:bg-gray-900 rounded ">
+                                    <a class="uc-accordion-title h6 md:h5 lg:display-6 fw-bold pe-4" href="#">2. What is your data security and compliance protocol ?</a>
+                                    <div class="uc-accordion-content lg:fs-5 opacity-70">
+                                        <p>We ensure your data is fully protected through encryption, strict access controls, and compliance with GDPR and other security standards.</p>
+                                    </div>
+                                </li>
+                                <li class="panel p-2 md:p-3 lg:p-4 bg-primary-25 dark:bg-gray-900 rounded ">
+                                    <a class="uc-accordion-title h6 md:h5 lg:display-6 fw-bold pe-4" href="#">3. How do you handle customer support and onboarding ?</a>
+                                    <div class="uc-accordion-content lg:fs-5 opacity-70">
+                                        <p>We offer dedicated customer support and a guided onboarding process to help you get started quickly and make the most of our platform.</p>
+                                    </div>
+                                </li>
+                                <li class="panel p-2 md:p-3 lg:p-4 bg-primary-25 dark:bg-gray-900 rounded ">
+                                    <a class="uc-accordion-title h6 md:h5 lg:display-6 fw-bold pe-4" href="#">4. Can the platform be customized to fit my specific workflow needs ?</a>
+                                    <div class="uc-accordion-content lg:fs-5 opacity-70">
+                                        <p>Yes, our platform is highly flexible and can be customized to match your specific workflow, tools, and business requirements.</p>
+                                    </div>
+                                </li>
+                                <li class="panel p-2 md:p-3 lg:p-4 bg-primary-25 dark:bg-gray-900 rounded ">
+                                    <a class="uc-accordion-title h6 md:h5 lg:display-6 fw-bold pe-4" href="#">5. What happens to my data if I decide to cancel my subscription ?</a>
+                                    <div class="uc-accordion-content lg:fs-5 opacity-70">
+                                        <p>Your data remains secure and accessible for a limited time after cancellation, allowing you to export or back it up before permanent deletion in accordance with our data retention policy.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section-footer panel vstack gap-2 items-center mt-6 sm:mt-8 xl:mt-9">
+                            <a href="page-faq.html" class="btn btn-md lg:btn-lg btn-outline-primary fs-6 px-4 dark:text-white dark:hover:text-dark dark:hover:bg-white border rounded-pill">
+                                <span>Still have a question ?</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section end -->
+
+        <!-- Cta Start -->
+        <div id="section_cta" class="section-cta section panel">
+            <div class="section-outer panel pb-6 lg:pb-8 xl:pb-10" data-anime="onview: -100; translateY: [24, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 200;">
+                <div class="container max-w-2xl">
+                    <div class="section-inner panel">
+                        <div class="cta-item panel px-4 py-6 sm:p-8 lg:p-9 rounded overflow-hidden bg-primary dark:bg-gray-900">
+                            <div class="position-absolute top-0 start-0 w-64px sm:w-fit lg:w-fit d-none sm:d-block"><img src="../assets/images/common/rectangle-cta-01.svg" alt="Rectangle Insignia"></div>
+                            <div class="position-absolute bottom-0 end-0 w-64px sm:w-fit lg:w-fit d-none sm:d-block"><img src="../assets/images/common/rectangle-cta-02.svg" alt="Rectangle Insignia"></div>
+                            <div class="position-absolute sm:w-32px lg:w-48px d-none sm:d-block md:d-none lg:d-block" style="top: 12%; right: 42%;"><img src="../assets/images/common/shape-02.svg" alt="Shape Insignia"></div>
+                            <div class="position-absolute w-100px md:w-56px lg:w-80px d-none sm:d-block md:d-none lg:d-block" style="left: 30%; bottom: 8%;"><img src="../assets/images/common/shape-01.svg" alt="Shape Insignia"></div>
+                            <img src="../assets/images/common/cubes-02.svg" alt="Icon" class="cubes position-absolute bottom-0 start-0 w-48px lg:w-80px text-secondary d-none sm:d-block z-999" data-uc-svg>
+                            <img src="../assets/images/common/cubes-02.svg" alt="Icon" class="cubes position-absolute top-0 end-0 w-48px lg:w-80px text-secondary d-none sm:d-block z-999" data-uc-svg>
+                            <div class="vstack sm:hstack gap-4 justify-between">
+                                <div class="panel">
+                                    <h2 class="position-relative display-5 md:display-4 xl:display-3 mb-0 text-white z-99 text-center sm:text-start">Subscribe to Insignia’s <br class="d-none sm:d-block"> newsletter</h2>
+                                    <img class="circle position-absolute xl:w-200px z-0 d-none lg:d-block" src="../assets/images/common/circle.svg" alt="svg">
+                                </div>
+                                <div class="panel sm:w-400px lg:w-auto xl:w-400px">
+                                    <img class="arrow position-absolute w-100px xl:w-auto text-secondary d-none lg:d-block" style="transform: scaleX(-1) rotate(45deg) !important;" src="../assets/images/common/arrow-02.svg" alt="svg">
+                                    <div class="vstack hstack-sm gap-1">
+                                        <input type="email" class="form-control xl:fs-5 h-48px w-full bg-white dark:bg-gray-800 border-0" placeholder="info@inisigniauix.com">
+                                        <button type="submit" class="btn btn-secondary btn-md fs-5 sm:w-2/3 text-primary">Subscribe</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cta End -->
+
+    </div>
+
+    <!-- Wrapper end -->
+
+    <!-- Footer start -->
+
+    <!-- Footer start -->
+    <footer id="uc-footer" class="uc-footer panel overflow-hidden " data-anime="onview: -100; translateY: [24, 0]; opacity: [0, 1]; easing: easeOutCubic; duration: 450; delay: 200;">
+        <div class="footer-outer">
+            <div class="container max-w-2xl">
+                <div class="footer-inner vstack gap-4 lg:gap-6 xl:gap-8">
+                    <div class="uc-footer-widgets panel">
+                        <div class="row child-cols-6 lg:child-cols g-4">
+                            <div class="col-12 xl:col-4">
+                                <div class="panel vstack items-start gap-3 xl:gap-4">
+                                    <div>
+                                        <a href="index.html" style="width: 140px">
+                                            <img class="w-200px d-block dark:d-none" src="../assets/images/main-logo/logo-light.svg" alt="Logo light">
+                                            <img class="w-200px d-none dark:d-block" src="../assets/images/main-logo/logo-dark.svg" alt="Logo dark">
+                                        </a>
+                                        <p class="fs-4 mt-2">Empower your team with intelligent CRM solutions that boost efficiency, automate workflows, and drive growth.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 sm:col">
+                                <div class="panel">
+                                    <div class="row child-cols-6 sm:child-cols-3 g-2 justify-end">
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Main pages</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="page-about.html">About</a></li>
+                                                    <li><a href="page-services.html">Services</a></li>
+                                                    <li><a href="page-pricing.html">Pricing</a></li>
+                                                    <li><a href="page-blog.html">Blog</a></li>
+                                                    <li><a href="page-contact.html">Contact</a></li>
+                                                    <li><a href="page-contact-2.html">Contact - v2</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Product</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="shop.html">Marketing</a></li>
+                                                    <li><a href="shop-sidebar.html">Sales</a></li>
+                                                    <li><a href="shop-product-detail.html">CMS</a></li>
+                                                    <li><a href="shop-order.html">Operations</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Features</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="page-feature.html">Core feature</a></li>
+                                                    <li><a href="page-integrations.html">Advanced feature</a></li>
+                                                    <li><a href="index.html">Customization</a></li>
+                                                    <li><a href="index.html">Update</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="panel w-fit">
+                                                <h5 class="uc-nav-header h3 m-0 mb-1 xl:mb-2">Resources</h5>
+                                                <ul class="nav-y gap-1 fw-medium">
+                                                    <li><a href="blog.html">Blog</a></li>
+                                                    <li><a href="page-team.html">Freelancers</a></li>
+                                                    <li><a href="page-faq.html">Style guide</a></li>
+                                                    <li><a href="sign-up.html">Login</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="uc-footer-bottom panel vstack lg:hstack gap-3 justify-center lg:justify-between py-3 bg-primary dark:bg-gray-900 mt-8">
+                <div class="container max-w-2xl">
+                    <div class="panel">
+                        <div class="vstack items-center sm:hstack justify-between">
+                            <div class="panel text-white">
+                                <p>© 2025 <a href="#" class="text-secondary text-none">Insignia</a> All Rights Reserved.</p>
+                            </div>
+                            <ul class="nav-x gap-2 fw-medium text-white">
+                                <li><a href="page-terms.html">Terms of use</a></li>
+                                <li><a href="page-privacy.html">Privacy notice</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer End -->
+
+    <!-- Footer end -->
+
+    <!-- include jquery & bootstrap js - NO DEFER on critical dependencies -->
+    <script defer src="../assets/js/libs/jquery.min.js"></script>
+    <script defer src="../assets/js/libs/bootstrap.min.js"></script>
+
+    <!-- include scripts - NO DEFER -->
+    <script defer src="../assets/js/libs/anime.min.js"></script>
+    <script defer src="../assets/js/libs/swiper-bundle.min.js"></script>
+    <script defer src="../assets/js/libs/typed.min.js"></script>
+    <script defer src="../assets/js/libs/scrollmagic.min.js"></script>
+    <script defer src="../assets/js/libs/prettify.min.js"></script>
+    <script defer src="../assets/js/libs/gsap.min.js"></script>
+    <script defer src="../assets/js/helpers/data-attr-helper.js"></script>
+    <script defer src="../assets/js/helpers/swiper-helper.js"></script>
+    <script defer src="../assets/js/helpers/anime-helper.js"></script>
+    <script defer src="../assets/js/helpers/typed-helper.js"></script>
+    <script defer src="../assets/js/uikit-components-bs.js"></script>
+
+    <!-- include app script -->
+    <script defer src="../assets/js/app-theme.js"></script>
+
+</body>
+
+</html>
